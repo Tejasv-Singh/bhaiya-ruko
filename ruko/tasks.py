@@ -59,7 +59,7 @@ async def plan(text, lang="hi", home=""):
     if not tasks:
         return []
     asked = await sarvam.check(text, [(t["who"], t["what"]) for t in tasks])
-    return [t for t, chance in zip(tasks, asked) if chance >= 0.4]
+    return [t for t, chance in zip(tasks, asked) if chance >= 0.5]
 
 
 async def shout(line, lang="hi", woman=False):
