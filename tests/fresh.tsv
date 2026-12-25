@@ -1,0 +1,64 @@
+id	who	lang	voice	text
+f_kabadi1	kabadi	hi	mohit_hi_conversational	कबाड़ीवाले! कबाड़ी वाले! पुराना सामान बेच दो!
+f_kabadi2	kabadi	hi	shubh_hi_ecomm	रद्दी, कॉपी, किताब, अख़बार, लोहा, पीतल बेच लो!
+f_sabzi1	sabzi	hi	sanchita_hi_market	लौकी, भिंडी, करेला, तोरी, ताज़ी सब्ज़ी ले लो!
+f_sabzi2	sabzi	hi	vipul_hi_social	आलू बीस रुपये किलो! प्याज़ तीस रुपये किलो!
+f_phal1	phal	hi	tarun_hi_sales	पपीता ले लो, अनार ले लो, मीठे अंगूर!
+f_phal2	phal	hi	mukul_hi_ads	सेब, कीनू, केले! पचास रुपये दर्जन केले!
+f_kachra1	kachra	hi	simran_hi_news	घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग अलग दीजिए।
+f_kachra2	kachra	hi	rahul_hi_conversational	कचरे वाला! कचरा दे दो, कचरा!
+f_doodh1	doodh	hi	aditya_hi_sales	दूध ले लो दूध! गाय का शुद्ध दूध, पनीर!
+f_doodh2	doodh	hi	sanchita_hi_market	दही ले लो, ताज़ी छाछ, मक्खन, दही!
+f_machhi1	machhi	hi	ashok_hi_character	मच्छी ले लो मच्छी! ताज़ा माल, झींगा, मच्छी!
+f_machhi2	machhi	hi	kabir_hi_conversational	ज़िंदा मछली! बढ़िया मछली, ताज़ी मछली!
+f_phool1	phool	hi	sanchita_hi_market	गजरा ले लो, मोगरे का गजरा! ताज़े फूल!
+f_phool2	phool	hi	mohit_hi_conversational	पूजा के फूल, माला, गेंदा! फूल वाला!
+f_kulfi1	kulfi	hi	chirag_hi_social	आइसक्रीम! ठंडी आइसक्रीम, चॉकलेट, वनीला!
+f_kulfi2	kulfi	hi	ashok_hi_character	मटका कुल्फ़ी! केसर पिस्ता कुल्फ़ी वाला!
+f_chaat1	chaat	hi	tarun_hi_sales	गरमा गरम भुट्टे! नींबू मसाला भुट्टा खाओ!
+f_chaat2	chaat	hi	aditya_hi_sales	चना जोर गरम! भेलपुरी, चटपटी चाट!
+f_dhaar1	dhaar	hi	ashok_hi_character	छुरी तेज़ करा लो! कैंची, चाकू पर धार!
+f_dhaar2	dhaar	hi	vipul_hi_social	चाकू छुरियाँ तेज़ करवा लो!
+f_repair1	repair	hi	mohit_hi_conversational	गैस चूल्हा रिपेयर! कुकर की सीटी, रबर, मिक्सी ठीक करवा लो!
+f_repair2	repair	hi	tarun_hi_sales	छाता ठीक करा लो! पुराना छाता, कुकर बनवा लो!
+f_razai1	razai	hi	aditya_hi_sales	कंबल ले लो! गरम कंबल, डबल बेड का कंबल!
+f_razai2	razai	hi	vipul_hi_social	गद्दे बनवा लो, रज़ाई भरवा लो, तकिया!
+f_bartan1	bartan	hi	roopa_hi_market	बाल्टी, टब, मग ले लो! स्टील की बाल्टी!
+f_bartan2	bartan	hi	tarun_hi_sales	पुराने कपड़ों के बदले बर्तन! कढ़ाई, पतीला!
+f_kapda1	kapda	hi	sanchita_hi_market	चादर ले लो चादर! पर्दे, तौलिये, चादर!
+f_kapda2	kapda	hi	ashok_hi_character	सूट के कपड़े! कॉटन की साड़ियाँ, सूट!
+f_kn1	kabadi	kn	chaitra_kn_conversation	ಹಳೇ ಕಬ್ಬಿಣ, ಹಳೇ ಪೇಪರ್, ಬಾಟಲಿ ಕೊಡಿ!
+f_kn2	phool	kn	chetan_kn_conversation	ಹೂವು! ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು!
+f_kn3	sabzi	kn	suchitra_kn_narration	ಸೊಪ್ಪು! ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು!
+f_ta1	machhi	ta	gokul_ta_narration	மீன்! மீன்! நல்ல மீன், சங்கரா மீன்!
+f_ta2	sabzi	ta	aravind_ta_ads	காய்கறி! கீரை, தக்காளி, வெங்காயம்!
+f_ta3	kabadi	ta	vijay_ta_narration	பழைய இரும்பு, பழைய புத்தகம், பாட்டில் எடுக்கிறோம்!
+f_te1	phool	te	kavitha_te_conversation	పూలు! మల్లెపూలు, బంతిపూలు!
+f_te2	kabadi	te	pooja_te_conversation	పాత ఇనుము కొంటాం! పాత పేపర్లు, సీసాలు!
+f_te3	phal	te	tarun_te_narration	అరటిపండ్లు! తాజా పండ్లు, బత్తాయి!
+f_bn1	sabzi	bn	bimal_bn_suspense	সবজি! আলু, পটল, বেগুন, শাক নেবেন!
+f_bn2	kabadi	bn	arnab_bn_conversation	পুরানো কাগজ, লোহা ভাঙা, টিন ভাঙা বিক্রি!
+f_bn3	machhi	bn	roopa_bn_conversational	মাছ নেবে মাছ! ইলিশ মাছ, চিংড়ি!
+f_mr1	kabadi	mr	soham_mr_narration	रद्दी! भंगार, जुने पेपर, पत्रा, भंगार!
+f_mr2	sabzi	mr	neha_mr_narration	ताजी भाजी! कांदे, बटाटे, टोमॅटो!
+f_mr3	kachra	mr	nilesh_mr_conversation	घंटागाडी आली! ओला कचरा, सुका कचरा द्या!
+f_gu1	kabadi	gu	pooja_gu_conversational	પસ્તી! જૂના છાપાં, ભંગાર આપો!
+f_gu2	sabzi	gu	bhavik_gu_conversation	શાકભાજી! બટાકા, ડુંગળી, તાજા ટામેટા!
+f_pa1	kabadi	pa	anand_pa_conversation	ਕਬਾੜ ਵੇਚ ਲਓ! ਰੱਦੀ, ਪੁਰਾਣਾ ਲੋਹਾ!
+f_pa2	sabzi	pa	jaspal_pa_banking	ਸਬਜ਼ੀ ਲੈ ਲਓ! ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ!
+t1	nobody	hi	shreya_hi_conversational	सुनो, शाम को आते हुए ब्रेड लेते आना।
+t2	nobody	hi	amit_hi_conversational	कबाड़ी वाले ने पिछली बार बहुत कम पैसे दिए थे।
+t3	nobody	hi	kavya_hi_conversational	आज खाने में आलू गोभी बना लेती हूँ।
+t4	nobody	hi	sumit_hi_conversational	यार मेरी बाइक की चाबी कहाँ गई?
+t5	nobody	hi	rahul_hi_conversational	सब्ज़ी वाला अब इस गली में क्यों नहीं आता?
+t6	nobody	hi	sarika_hi_conversation	बेटा होमवर्क कर लिया? चलो अंदर आओ।
+t7	nobody	hi	manan_hi_conversational	हाँ बोल भाई, मैं नीचे ही खड़ा हूँ।
+t8	nobody	hi	suhani_hi_social	कूड़ा कल सुबह दे देंगे, अभी रहने दो।
+t9	nobody	hi	kabir_hi_conversational	अरे धीरे चला, सामने बच्चा है!
+t10	nobody	hi	ritu_hi_conversation	मुझे तो इस बार दिवाली पर नई साड़ी चाहिए।
+t11	nobody	hi	ashutosh_hi_conversational	फूल वाली को बोल देना कल पूजा है।
+t12	nobody	hi	sumit_hi_conversational	मैच कौन जीता? मैंने तो देखा ही नहीं।
+t13	nobody	hi	simran_hi_conversation	आंटी नमस्ते, मम्मी घर पर हैं क्या?
+t14	nobody	hi	aayan_hi_conversational	पानी की मोटर बंद कर दो, टंकी भर गई है।
+t15	nobody	hi	rahul_hi_conversational	दो सौ रुपये में बैटरी बदल दी उसने।
+t16	nobody	hi	chirag_hi_social	चल ना, चाय पीने चलते हैं।

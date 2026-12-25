@@ -1,0 +1,5 @@
+-r requirements.txt
+numpy>=2.0
+praat-parselmouth>=0.4.6
+miniaudio>=1.61
+pytest>=8.0

@@ -1,0 +1,40 @@
+id	who	lang	voice	text
+kabadi1	kabadi	hi	aditya_hi_sales	कबाड़ी वाला! कबाड़ी! रद्दी, पेपर, लोहा, प्लास्टिक!
+kabadi2	kabadi	hi	ashok_hi_character	पुराना लोहा, टीन, टप्पर, रद्दी अख़बार बेच लो!
+kabadi3	kabadi	hi	tarun_hi_sales	भंगार वाला! पुराना फ्रिज, पुराना कूलर, पुरानी बैटरी, भंगार!
+sabzi1	sabzi	hi	roopa_hi_market	सब्ज़ी ले लो! आलू, प्याज़, टमाटर, गोभी!
+sabzi2	sabzi	hi	aditya_hi_sales	ताज़ी पालक, मेथी, मटर ले लो, हरी सब्ज़ी!
+phal1	phal	hi	sanchita_hi_market	केले ले लो केले! मीठे संतरे, सेब, अमरूद!
+kachra1	kachra	hi	anand_hi_news	कचरा गाड़ी आ गई है। कृपया अपना कचरा गाड़ी में डालें।
+kachra2	kachra	hi	tarun_hi_sales	कूड़े वाली गाड़ी! कूड़ा ले आओ, कूड़ा!
+doodh1	doodh	hi	ashok_hi_character	दूध! दूध वाला! ताज़ा दूध, दही!
+machhi1	machhi	hi	tarun_hi_sales	मछली! ताज़ी मछली ले लो, रोहू, कतला!
+phool1	phool	hi	roopa_hi_market	फूल ले लो फूल! गेंदे के फूल, माला!
+kulfi1	kulfi	hi	aditya_hi_sales	कुल्फ़ी! ठंडी ठंडी मलाई कुल्फ़ी, आइसक्रीम!
+chaat1	chaat	hi	ashok_hi_character	गरम मूंगफली! मूंगफली, गजक, रेवड़ी!
+chaat2	chaat	hi	roopa_hi_market	गोलगप्पे! पानी पूरी, गोलगप्पे खा लो!
+dhaar1	dhaar	hi	tarun_hi_sales	चाकू, छुरी, कैंची तेज़ करवा लो! धार लगवा लो!
+repair1	repair	hi	aditya_hi_sales	कुकर ठीक करा लो, गैस चूल्हा, मिक्सी रिपेयर!
+razai1	razai	hi	ashok_hi_character	रज़ाई, गद्दे भरवा लो! रुई धुनवा लो, कंबल!
+bartan1	bartan	hi	sanchita_hi_market	पुराने कपड़े दो, बर्तन ले लो! स्टील के बर्तन!
+kapda1	kapda	hi	roopa_hi_market	साड़ी, सूट, चादर ले लो! सस्ती चादर!
+kabadi_kn	kabadi	kn	chetan_kn_conversation	ಹಳೇ ಪೇಪರ್! ಹಳೇ ಕಬ್ಬಿಣ, ಪ್ಲಾಸ್ಟಿಕ್, ಹಳೇ ಪೇಪರ್!
+sabzi_kn	sabzi	kn	chaitra_kn_conversation	ತರಕಾರಿ! ಟೊಮ್ಯಾಟೊ, ಈರುಳ್ಳಿ, ಸೊಪ್ಪು, ತರಕಾರಿ!
+kabadi_ta	kabadi	ta	aravind_ta_ads	பழைய பேப்பர்! பழைய இரும்பு, பிளாஸ்டிக், பழைய பேப்பர்!
+phool_ta	phool	ta	vijay_ta_narration	பூ! பூ வாங்கம்மா, மல்லிகை பூ!
+kabadi_te	kabadi	te	tarun_te_narration	పాత పేపర్లు! పాత ఇనుము, పాత సామాన్లు కొంటాం!
+sabzi_te	sabzi	te	pooja_te_conversation	కూరగాయలు! టమాటా, వంకాయ, ఆకుకూరలు!
+machhi_bn	machhi	bn	arnab_bn_conversation	মাছ! টাটকা মাছ নেবে গো, রুই, কাতলা!
+dhaar_bn	dhaar	bn	bimal_bn_suspense	শিল কাটাও! শিল কাটাও! ছুরি কাঁচি শান দেবে!
+kabadi_mr	kabadi	mr	nilesh_mr_conversation	भंगारवाला! रद्दी, पेपर, लोखंड, भंगार!
+sabzi_mr	sabzi	mr	rupali_mr_stories	भाजी घ्या भाजी! मेथी, कोथिंबीर, वांगी!
+kabadi_gu	kabadi	gu	bhavik_gu_conversation	ભંગાર! પસ્તી, પેપર, લોખંડ, ભંગાર!
+kabadi_pa	kabadi	pa	harpreet_pa_narration	ਕਬਾੜੀਆ! ਰੱਦੀ, ਲੋਹਾ, ਪਲਾਸਟਿਕ ਵੇਚ ਲਓ!
+talk1	nobody	hi	rahul_hi_conversational	हाँ मैं बस निकल रहा हूँ, दस मिनट में पहुँच जाऊँगा।
+talk2	nobody	hi	shreya_hi_conversational	कल वो कबाड़ी वाला आया था क्या? मुझे उसको अख़बार देने थे।
+talk3	nobody	hi	kavya_hi_conversational	मम्मी, आज सब्ज़ी में क्या बना रही हो?
+talk4	nobody	hi	manan_hi_conversational	भाई बाइक थोड़ी साइड में लगा ले, गाड़ी निकालनी है।
+talk5	nobody	hi	priya_hi_recovery	बेटा, इधर आओ, सड़क पर मत खेलो, गाड़ी आ रही है।
+talk6	nobody	hi	sumit_hi_conversational	कूड़े वाली गाड़ी आज भी नहीं आई, तीन दिन हो गए।
+talk7	nobody	hi	amit_hi_conversational	अरे शर्मा जी, कैसे हैं आप? बहुत दिनों बाद दिखे।
+talk8	nobody	hi	mohit_hi_conversational	दूध वाले का हिसाब कर दिया मैंने, दो हज़ार दिए।

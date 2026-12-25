@@ -1,0 +1,16 @@
+[
+ {
+  "who": "kabadi",
+  "what": "Old newspapers",
+  "line": "कबाड़ी वाले भैया! ज़रा रुकिए! पुराने अख़बार देने हैं!",
+  "means": "Kabadi brother! Please wait! We have old newspapers to give!",
+  "audio": "/clips/task-kabadi.mp3"
+ },
+ {
+  "who": "sabzi",
+  "what": "Half a kilo of tomatoes",
+  "line": "सब्ज़ी वाले भैया! रुको, रुको! आधा किलो टमाटर चाहिए!",
+  "means": "Sabzi brother! Wait, wait! We need half a kilo of tomatoes!",
+  "audio": "/clips/task-sabzi.mp3"
+ }
+]

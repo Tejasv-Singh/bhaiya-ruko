@@ -1,0 +1,4049 @@
+[
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kabadi1",
+  "who": "kabadi",
+  "said": "कबाड़ीवाले! कबाड़ी वाले! पुराना सामान बेच दो!",
+  "calls": [
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, पुराना सामान बेच दो।",
+    "who": "kabadi",
+    "chance": 0.83,
+    "sure": true
+   },
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, पुराना सामान बेचकर कुछ पैसे दिए थे।",
+    "who": "kabadi",
+    "chance": 0.58,
+    "sure": true
+   },
+   {
+    "heard": "कबाड़ी वाले, आज खाने कबाड़ी वाले, पुराना सामान बेच दो।",
+    "who": "kabadi",
+    "chance": 0.87,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kabadi2",
+  "who": "kabadi",
+  "said": "रद्दी, कॉपी, किताब, अख़बार, लोहा, पीतल बेच लो!",
+  "calls": [
+   {
+    "heard": "रद्दी, कॉपी, किताब, अखबार, लोहा, पीतल, पेच लो।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, कॉपी, किताब, अखबार, लोहा, पीतल बेच लो।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, कॉपी, किताब, अखबार, लोहा, पीतल बेच लो।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_sabzi1",
+  "who": "sabzi",
+  "said": "लौकी, भिंडी, करेला, तोरी, ताज़ी सब्ज़ी ले लो!",
+  "calls": [
+   {
+    "heard": "लौकी नीमी करीला तोरी ताजी सब्जी ले लो।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "लौकी, भिंडी, करेला, तोरी ताजी सब ले लू।",
+    "who": "sabzi",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "लौकी, भिन्नी, करीला, सोरी, ताजे सब्ज़े ले लो। मैं नीचे ही खड़ा हूँ।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_sabzi2",
+  "who": "sabzi",
+  "said": "आलू बीस रुपये किलो! प्याज़ तीस रुपये किलो!",
+  "calls": [
+   {
+    "heard": "आलू 200 रुपये किलो, प्याज़ 30 रुपये किलो।",
+    "who": "sabzi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "आलू 20 रुपये किलो, प्याज़ 30 रुपये। चल ना, चाय पीने चलते हैं।",
+    "who": "sabzi",
+    "chance": 0.43,
+    "sure": false
+   },
+   {
+    "heard": "आलू 20 रुपये किलो, प्याज़ 20 रुपये। शाम को आते हुए ब्रेड लेते आना।",
+    "who": "sabzi",
+    "chance": 0.53,
+    "sure": false
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_phal1",
+  "who": "phal",
+  "said": "पपीता ले लो, अनार ले लो, मीठे अंगूर!",
+  "calls": [
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मीठे अंगूर। अरे धीरे चला।",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मुझे तो इस बार दिवाली पर नई साड़ी चाहिए।",
+    "who": "phal",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मीठे अंगूर, फूल वाली कोको, कल पूजा है।",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_phal2",
+  "who": "phal",
+  "said": "सेब, कीनू, केले! पचास रुपये दर्जन केले!",
+  "calls": [
+   {
+    "heard": "सेब, कीनो, आलू, केले, 50 रुपये दर्जन केले।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "सेब, कीनो, केले 50 रुपये दर्जन केले।",
+    "who": "phal",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "सेब, सब्ज़ी, केला अब इस के लिए क्यों नहीं आता? 50 रुपये दर्जन केले।",
+    "who": "phal",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kachra1",
+  "who": "kachra",
+  "said": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग अलग दीजिए।",
+  "calls": [
+   {
+    "heard": "घर में कचरा निकालिए, नीला कचरा और सूखा कचरा अलग-अलग दीजिए।",
+    "who": null,
+    "chance": 0.15,
+    "sure": false
+   },
+   {
+    "heard": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग-अलग दीजिए।",
+    "who": "kachra",
+    "chance": 0.57,
+    "sure": true
+   },
+   {
+    "heard": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग-अलग कीजिए।",
+    "who": "kachra",
+    "chance": 0.61,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kachra2",
+  "who": "kachra",
+  "said": "कचरे वाला! कचरा दे दो, कचरा!",
+  "calls": [
+   {
+    "heard": "कचरेवाला कचरा दे दो कचरा।",
+    "who": "kachra",
+    "chance": 0.49,
+    "sure": false
+   },
+   {
+    "heard": "कचरे वाला कचरा दे दो कचरा।",
+    "who": "kachra",
+    "chance": 0.78,
+    "sure": true
+   },
+   {
+    "heard": "कचरे वाला कचरा दिन दो, कचरा धीरे चला।",
+    "who": "kachra",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_doodh1",
+  "who": "doodh",
+  "said": "दूध ले लो दूध! गाय का शुद्ध दूध, पनीर!",
+  "calls": [
+   {
+    "heard": "दूध ले लो दूध, गाय का दूध। शाम को आते हुए ब्रेड लेते हैं, पनीर।",
+    "who": "doodh",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "कबाड़ी वाले ने पिछली बार बहुत कम पैसे दिए थे। गाय का शुद्ध पनीर।",
+    "who": null,
+    "chance": 0.11,
+    "sure": false
+   },
+   {
+    "heard": "नून ले लो नून, गाय का दूध, पनीर।",
+    "who": "doodh",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "doodh"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_doodh2",
+  "who": "doodh",
+  "said": "दही ले लो, ताज़ी छाछ, मक्खन, दही!",
+  "calls": [
+   {
+    "heard": "दही ले लो, ताजी छाछ, मक्खन, दही।",
+    "who": "doodh",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "दही ले लो, ताज़ी छाछ, मक्खन, दही। मैच कौन जीता?",
+    "who": "doodh",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "दही ले लो, सांझी खा। आंटी नमस्ते, मम्मी घर पर है क्या?",
+    "who": null,
+    "chance": 0.3,
+    "sure": false
+   }
+  ],
+  "stopped": "doodh"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_machhi1",
+  "who": "machhi",
+  "said": "मच्छी ले लो मच्छी! ताज़ा माल, झींगा, मच्छी!",
+  "calls": [
+   {
+    "heard": "मच्छी ले लो मच्छी। सब्जी वाला आपकी गली में क्यों नहीं आता?",
+    "who": "machhi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "मच्छी ले लो, मच्छी। ताज़ा माल, छींगा, मच्छी। बेटा होमवर्क कर लिया? चलो।",
+    "who": "machhi",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "मच्छी लेनो, मच्छी का बामाल, मच्छी का मच्छी।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_machhi2",
+  "who": "machhi",
+  "said": "ज़िंदा मछली! बढ़िया मछली, ताज़ी मछली!",
+  "calls": [
+   {
+    "heard": "जिंदा मछली, 200 रुपये में बढ़िया मछली, ताजी मछली।",
+    "who": "machhi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ज़िंदा मछली, बढ़िया मछली, ताजी मछली।",
+    "who": "machhi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ज़िंदा मछली, शाम को आते वक्त बढ़िया मछली, ताज़ी मछली।",
+    "who": "machhi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_phool1",
+  "who": "phool",
+  "said": "गजरा ले लो, मोगरे का गजरा! ताज़े फूल!",
+  "calls": [
+   {
+    "heard": "गजरा ले लो मोगरे का गेंदा, साथे फूल।",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गजरा ले लो, मुझे तो इस बार दिवाली पर नई साड़ी चाहिए, ताज़े फूल।",
+    "who": "phool",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "कल्लाली लो मुगरी का जस्सा ताजे फूल।",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_phool2",
+  "who": "phool",
+  "said": "पूजा के फूल, माला, गेंदा! फूल वाला!",
+  "calls": [
+   {
+    "heard": "पूजा के फूल, माला, गेंदा फूल वाला। आज खाने में आलू।",
+    "who": "phool",
+    "chance": 0.87,
+    "sure": true
+   },
+   {
+    "heard": "पूजा के फूल, माला, गेंदा, फूलवा। यार, बाइक की चाबी कहाँ गई?",
+    "who": "phool",
+    "chance": 0.89,
+    "sure": true
+   },
+   {
+    "heard": "पूजा खेम फूल माला गेंदा फूल वाला, अब इस गली में क्यों नहीं आता?",
+    "who": "phool",
+    "chance": 0.89,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kulfi1",
+  "who": "kulfi",
+  "said": "आइसक्रीम! ठंडी आइसक्रीम, चॉकलेट, वनीला!",
+  "calls": [
+   {
+    "heard": "आइसक्रीम! आंटी नमस्ते, मम्मी घर पर नहीं है। चॉकलेट, वनीला।",
+    "who": "kulfi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "आइसक्रीम। ठंडी आइसक्रीम। चॉकलेट, वनीला।",
+    "who": "kulfi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "आइसक्रीम। इंडिया आइसक्रीम। चॉकलेट, मनीला।",
+    "who": "kulfi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "kulfi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kulfi2",
+  "who": "kulfi",
+  "said": "मटका कुल्फ़ी! केसर पिस्ता कुल्फ़ी वाला!",
+  "calls": [
+   {
+    "heard": "मटका कुल्फी, केसर पिस्ता कुल्फी वाला।",
+    "who": "kulfi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "मटका कुड़मी। कूड़ा करदा दे देंगे। पिता कुड़मे वाला।",
+    "who": "kachra",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "मटका कुल्फी। अरे धीरे, केसर पिस्ता कुल्फी वाला।",
+    "who": "kulfi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "kulfi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_chaat1",
+  "who": "chaat",
+  "said": "गरमा गरम भुट्टे! नींबू मसाला भुट्टा खाओ!",
+  "calls": [
+   {
+    "heard": "गरमागरम भुट्टे, नींबू मसाला भुट्टा खाओ।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गरमा गरम में मसाला भुट्टा खाओ।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गरमा गरम भुट्टी, नींबू मसाला भुट्टा खाओ।",
+    "who": "chaat",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "chaat"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_chaat2",
+  "who": "chaat",
+  "said": "चना जोर गरम! भेलपुरी, चटपटी चाट!",
+  "calls": [
+   {
+    "heard": "चना, चावल, गरम, तीली, पूरी, चटपटी चाट।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चला दूर गरम भेलपुरी चटपटी चाट।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चना जोर गरम, तेलपुरी चटपटी चाट।",
+    "who": "chaat",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "chaat"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_dhaar1",
+  "who": "dhaar",
+  "said": "छुरी तेज़ करा लो! कैंची, चाकू पर धार!",
+  "calls": [
+   {
+    "heard": "छुरी तेज़ करा लो, सब्ज़ी वाला अब क्यों नहीं आता ऊपर थाल?",
+    "who": "dhaar",
+    "chance": 0.83,
+    "sure": true
+   },
+   {
+    "heard": "छुरी तेज करा लो, कैंची, चाकू पर धार।",
+    "who": "dhaar",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "छुरी तेज करा लो, कैसी जादूगरन।",
+    "who": "dhaar",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_dhaar2",
+  "who": "dhaar",
+  "said": "चाकू छुरियाँ तेज़ करवा लो!",
+  "calls": [
+   {
+    "heard": "चाकू, छुरीया, केस करवा लो।",
+    "who": "dhaar",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चाकू, छुरीयां, तेज करबा, चल ना चाय पीने चल।",
+    "who": "dhaar",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "चाकू, छुरियां तेज करवा लो। शाम को आते हुए।",
+    "who": "dhaar",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_repair1",
+  "who": "repair",
+  "said": "गैस चूल्हा रिपेयर! कुकर की सीटी, रबर, मिक्सी ठीक करवा लो!",
+  "calls": [
+   {
+    "heard": "गैस चूल्हा रिपेयर, कुकर की सीटी, रबर, मिक्सी ठीक करवा लो।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गैस चूल्हा रिपेयर, कुकर की सीटी, रबर, मिक्सी, इस बार दिवाली पर नई साड़ी।",
+    "who": "repair",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "गैस चूल्हा रिपेयर, कुकर की सीटी, रबर मिस्त्री ठीक कर।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_repair2",
+  "who": "repair",
+  "said": "छाता ठीक करा लो! पुराना छाता, कुकर बनवा लो!",
+  "calls": [
+   {
+    "heard": "छाता ठीकरा लो, पुराना छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "छाता ठीक करो, पुराना छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "छाता ठीक करा लो, पुराना छाता कुकर बनवा लो, दिल्ली में क्यों नहीं आता?",
+    "who": "repair",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_razai1",
+  "who": "razai",
+  "said": "कंबल ले लो! गरम कंबल, डबल बेड का कंबल!",
+  "calls": [
+   {
+    "heard": "कमबल ले लो, गरम कमबल, डबल बेड का कमबल।",
+    "who": "razai",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल।",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल।",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_razai2",
+  "who": "razai",
+  "said": "गद्दे बनवा लो, रज़ाई भरवा लो, तकिया!",
+  "calls": [
+   {
+    "heard": "गंदे बनवा लो, रजाई भरवा लो, तकिया, मैं नीचे ही।",
+    "who": "razai",
+    "chance": 0.87,
+    "sure": true
+   },
+   {
+    "heard": "गंदे बनवा लो, रजाई भरवा लो, तकिया।",
+    "who": "razai",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "गंदे बनवा लो, रसाई बनवा लो, तकिया।",
+    "who": "razai",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_bartan1",
+  "who": "bartan",
+  "said": "बाल्टी, टब, मग ले लो! स्टील की बाल्टी!",
+  "calls": [
+   {
+    "heard": "पायल की डफ मग ले लो, स्टील की पायल शाम को आते।",
+    "who": "bartan",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "बाल्टी स्टील की बाल्टी थी।",
+    "who": "bartan",
+    "chance": 0.53,
+    "sure": false
+   },
+   {
+    "heard": "बाल्टी, टब, मग ले लूँ। आज हम ही आलू गोभी बनाने के लिए।",
+    "who": "sabzi",
+    "chance": 0.78,
+    "sure": true
+   }
+  ],
+  "stopped": "bartan"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_bartan2",
+  "who": "bartan",
+  "said": "पुराने कपड़ों के बदले बर्तन! कढ़ाई, पतीला!",
+  "calls": [
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला।",
+    "who": "bartan",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला।",
+    "who": "bartan",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला।",
+    "who": "bartan",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "bartan"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kapda1",
+  "who": "kapda",
+  "said": "चादर ले लो चादर! पर्दे, तौलिये, चादर!",
+  "calls": [
+   {
+    "heard": "चादर ले लूँ चादर, पर्दे धो लिए चादर।",
+    "who": "kapda",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "चादर ले लो चादर, पर्दे तोनी चादर।",
+    "who": "kapda",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "चादर ले लो चादर, परते बोलिए चादर।",
+    "who": "kapda",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kapda"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kapda2",
+  "who": "kapda",
+  "said": "सूट के कपड़े! कॉटन की साड़ियाँ, सूट!",
+  "calls": [
+   {
+    "heard": "सूट के कपड़े। ₹200 में बैटरी वाली साड़ियां, सूट।",
+    "who": "kapda",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "सूट के कपड़े और दिन की साड़ियाँ सूट।",
+    "who": "kapda",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "सूर के कपड़े और पहनती साड़ियां। सुनो, शाम को आते हुए।",
+    "who": "kapda",
+    "chance": 0.84,
+    "sure": true
+   }
+  ],
+  "stopped": "kapda"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kn1",
+  "who": "kabadi",
+  "said": "ಹಳೇ ಕಬ್ಬಿಣ, ಹಳೇ ಪೇಪರ್, ಬಾಟಲಿ ಕೊಡಿ!",
+  "calls": [
+   {
+    "heard": "ಹಳೆ ಕಬ್ಬಿಣ ಹಳೆ ಪೇಪರ್ ಬಾಟ್ಲ್ ನೀ ಪುಡಿ.",
+    "who": "kabadi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ಹಳೆ ಕಬ್ಬಿನ ಹಳೆ ಪೇಪರ್ ಬಾಟ್ಲಿ ಕುಡಿ.",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ಹಳೆ ಕಪ್ಪಿನ ಹಳೆ ಪೇಪರ್ ಮಾಡ್ಲಿ.",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kn2",
+  "who": "phool",
+  "said": "ಹೂವು! ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು!",
+  "calls": [
+   {
+    "heard": "ಗೋವು, ಮಲ್ಲಿಗೆ, ಸೇವಂತಿಗೆ.",
+    "who": "phool",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "ಕು ಮಲ್ಲಿಗೆ ಕು ಸೇವಂತಿಗೆ ಕು.",
+    "who": "phool",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "ಮಲ್ಲಿಗೆ.",
+    "who": "phool",
+    "chance": 0.9,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_kn3",
+  "who": "sabzi",
+  "said": "ಸೊಪ್ಪು! ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು!",
+  "calls": [
+   {
+    "heard": "ಆಂಟಿ ನಮಸ್ತೆ, ಪಬ್ನಿ ಹೊರಗಡೆ ಇದ್ದಾರಾ?",
+    "who": null,
+    "chance": 0.26,
+    "sure": false
+   },
+   {
+    "heard": "ಸೊಪ್ಪು, ಮೆಣಸಿನ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು.",
+    "who": "sabzi",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "ಸೊಪ್ಪು, ಮೆಂತೆ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು.",
+    "who": "sabzi",
+    "chance": 0.91,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_ta1",
+  "who": "machhi",
+  "said": "மீன்! மீன்! நல்ல மீன், சங்கரா மீன்!",
+  "calls": [
+   {
+    "heard": "மீன், மீன், மல்லி மீன், பன்கரா மீன்.",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "மீன், மீன், மலையாளம் மீன், பன்கரா மீன்.",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "மீன், மீன், மலக்க மீன், பங்கரா மீன். அர்ரே, தீரே, சலா.",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_ta2",
+  "who": "sabzi",
+  "said": "காய்கறி! கீரை, தக்காளி, வெங்காயம்!",
+  "calls": [
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_ta3",
+  "who": "kabadi",
+  "said": "பழைய இரும்பு, பழைய புத்தகம், பாட்டில் எடுக்கிறோம்!",
+  "calls": [
+   {
+    "heard": "பழைய இரும்பு, பழைய புத்தகம் பாட்டில்.",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "பழைய இரும்பு, பழைய புத்தகம், பாட்டில் இருக்கிறோம்.",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "பழைய இரும்பு, பழைய புத்தகம் பாட்டில் நிற்கிறோம்.",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_te1",
+  "who": "phool",
+  "said": "పూలు! మల్లెపూలు, బంతిపూలు!",
+  "calls": [
+   {
+    "heard": "పూలు మల్లె పూలు బంతి వాలా అబ్ ఇస్ గలీ మే క్యూం నహీ ఆతా?",
+    "who": "phool",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "బేటా హబ్బర్ కరలియా, చలో అండర. మల్లె పూలు బంతి పూలు.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "పూలు మల్లెపూలు మనకి పూలు నేను కిందే నిలబడ్డాను.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_te2",
+  "who": "kabadi",
+  "said": "పాత ఇనుము కొంటాం! పాత పేపర్లు, సీసాలు!",
+  "calls": [
+   {
+    "heard": "పాత ఇనుము కొంటాం, పాత పేపర్లు, తీగలు.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "పాత ఇనుము కొంటాం, పాత పేపర్లు, సీసాలు.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "పాత ఇనుము కొంటాం, పాత పేపర్లు, సీతాలు, సాయంత్రం వచ్చే బ్రెడ్.",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_te3",
+  "who": "phal",
+  "said": "అరటిపండ్లు! తాజా పండ్లు, బత్తాయి!",
+  "calls": [
+   {
+    "heard": "తాజాగా పండ్లు, బత్తాయి.",
+    "who": "phal",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "అంటి పండలు, తాజా పండలు, పటాయి. నాకు ఈసారి దీపావళి.",
+    "who": "phool",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "అరటి పండ్లు, తాజా పండ్లు, పత్తాయి.",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_bn1",
+  "who": "sabzi",
+  "said": "সবজি! আলু, পটল, বেগুন, শাক নেবেন!",
+  "calls": [
+   {
+    "heard": "সবজি আলু পটল বেগুনটা নেবেন।",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "সবজি আলু পটল বেগুন টাটকা নেবেন।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন, তরকারিওয়ালা চাটনিতে কেন নেই?",
+    "who": "sabzi",
+    "chance": 0.79,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_bn2",
+  "who": "kabadi",
+  "said": "পুরানো কাগজ, লোহা ভাঙা, টিন ভাঙা বিক্রি!",
+  "calls": [
+   {
+    "heard": "পুরানো কাগজ, লোহা, ভাঙা মাটি, ভাঙা বিক্রি।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "পুরানো কাগজ, লোহা, ভাঙা টিন, ভাঙা পিকলি।",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "পুরানো কাগজ, লোহা, ভাঙা টিন, ভাঙা বিক্রি।",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_bn3",
+  "who": "machhi",
+  "said": "মাছ নেবে মাছ! ইলিশ মাছ, চিংড়ি!",
+  "calls": [
+   {
+    "heard": "মাছ নেবে মাছ, ইলিশ মাছ, চিংড়ি।",
+    "who": "machhi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "মাছ, নেমে মাছ, কুডা কাল ইভ্যাচ ডে, মাছ, আভি দি দি।",
+    "who": "machhi",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "মাছ নেবে? মাছ, ইলিশ মাছ, চিংড়ি।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_mr1",
+  "who": "kabadi",
+  "said": "रद्दी! भंगार, जुने पेपर, पत्रा, भंगार!",
+  "calls": [
+   {
+    "heard": "रद्दी, भंगार, जुने पेपर, पत्रा, भंगार.",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "गड्डी, भंगार, चुनिये, पेपर, पत्रा, भंगार, बाडीवालेने पिछली बार.",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, भंगार, जुने पेपर, आज कांदे, आलू, गोबी, भंगार.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_mr2",
+  "who": "sabzi",
+  "said": "ताजी भाजी! कांदे, बटाटे, टोमॅटो!",
+  "calls": [
+   {
+    "heard": "ताजी भाजी, कांदे, बटाटे, टोमॅटो.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ताजी भाजी कांदे, बटाटे, टोमॅटो.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ताजी भाजी, कांदे, बटाटे. मी म्हणते, मम्मी घर पर हैं क्या?",
+    "who": "sabzi",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_mr3",
+  "who": "kachra",
+  "said": "घंटागाडी आली! ओला कचरा, सुका कचरा द्या!",
+  "calls": [
+   {
+    "heard": "घंटा घडी आली, सब्जी वाला, ओला कचरा, सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "घंटागाडी आली, ओला कचरा, सुका कचरा द्या. चलो अंदर आओ.",
+    "who": "kachra",
+    "chance": 0.74,
+    "sure": true
+   },
+   {
+    "heard": "घंटागाडी आली, ओला कचरा सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.81,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_gu1",
+  "who": "kabadi",
+  "said": "પસ્તી! જૂના છાપાં, ભંગાર આપો!",
+  "calls": [
+   {
+    "heard": "200 રૂપિયામાં બેડરૂમ છાપા ભંગારા પો.",
+    "who": "kabadi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "પસ્તી, જૂના છાપા, ભંગારા, પુલ.",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "સુનો શામ કો આતે હુએ દેખા થાપા ભંગારા હું.",
+    "who": "kabadi",
+    "chance": 0.51,
+    "sure": false
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_gu2",
+  "who": "sabzi",
+  "said": "શાકભાજી! બટાકા, ડુંગળી, તાજા ટામેટા!",
+  "calls": [
+   {
+    "heard": "શાકભાજી, બટાકા, ડુંગરી, તાજા ટમેટા, ચલીએ ચલા સામે.",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "શાકભાજી, બટાકા, ડુંગળી, તાજા ટામેટાં.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "શાકભાજી, ફટાકા, ટુંગી, તાજા ટામેટા.",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_pa1",
+  "who": "kabadi",
+  "said": "ਕਬਾੜ ਵੇਚ ਲਓ! ਰੱਦੀ, ਪੁਰਾਣਾ ਲੋਹਾ!",
+  "calls": [
+   {
+    "heard": "ਕਬਾੜ ਵੇਚ ਲਓ ਰੱਤੀ, ਖੁਰਾਨਾ ਰੋਹਾ।",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "ਕਮਾੜ ਵੇਚ ਲਓ ਰੱਤੀ ਭਰ ਵੀ ਖੁਰਾਕ।",
+    "who": "dhaar",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "ਕਬਾੜ ਵੇਚ ਲਓ ਰੱਤੀ ਭਰ ਪੁਰਾਣਾ।",
+    "who": "kabadi",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, a little louder than the traffic",
+  "id": "f_pa2",
+  "who": "sabzi",
+  "said": "ਸਬਜ਼ੀ ਲੈ ਲਓ! ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ!",
+  "calls": [
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ ਪਿਆਜ਼। ਆਂਟੀ ਨਮਸਤੇ, ਮੰਮੀ ਘਰ ਪਰ ਹੈਂ ਕਿਆ?",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ, ਤੋ ਰੁਪਏ ਮੇਂ ਪਿਆਜ਼, ਗੋਭੀ।",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kabadi1",
+  "who": "kabadi",
+  "said": "कबाड़ीवाले! कबाड़ी वाले! पुराना सामान बेच दो!",
+  "calls": [
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, पुराना सामान बेच दो।",
+    "who": "kabadi",
+    "chance": 0.83,
+    "sure": true
+   },
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, पुराना सामान बेच दो। दिवाली पर नई साड़ी चाहिए।",
+    "who": "kabadi",
+    "chance": 0.74,
+    "sure": true
+   },
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, पुराना सामान बेच दो। फूल वाली को बोल देना।",
+    "who": "kabadi",
+    "chance": 0.86,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kabadi2",
+  "who": "kabadi",
+  "said": "रद्दी, कॉपी, किताब, अख़बार, लोहा, पीतल बेच लो!",
+  "calls": [
+   {
+    "heard": "रद्दी, कॉपी, किताब, अखबार, लोहा, पीतल बेच लो।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, कॉपी, किताब, अखबार, लोहा, पीतल, मेज, लोग। बाइक की चाबी कहाँ गई?",
+    "who": "kabadi",
+    "chance": 0.68,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, कॉपी, किताब, अखबार, लोहा, पीतल बेच लो।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_sabzi1",
+  "who": "sabzi",
+  "said": "लौकी, भिंडी, करेला, तोरी, ताज़ी सब्ज़ी ले लो!",
+  "calls": [
+   {
+    "heard": "आंटी नमस्ते, लॉलीपॉप, करेला, तोरी, ताज़ी सब्ज़ी ले लो।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "लौकी, भिंडी, करेला, तोरी, ताज़ी सब्ज़ी ले लो।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "लौकी, भिंडी, करेला, तोरी, ताज़ी सब्ज़ी ले लो।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_sabzi2",
+  "who": "sabzi",
+  "said": "आलू बीस रुपये किलो! प्याज़ तीस रुपये किलो!",
+  "calls": [
+   {
+    "heard": "आलू 20 रुपये किलो, प्याज 30 रुपये किलो।",
+    "who": "sabzi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "आलू 30 रुपये किलो, प्याज 30 रुपये किलो।",
+    "who": "sabzi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "आलू 20 रुपये किलो, प्याज़ 30 रुपये किलो।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_phal1",
+  "who": "phal",
+  "said": "पपीता ले लो, अनार ले लो, मीठे अंगूर!",
+  "calls": [
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मीठे अंगूर।",
+    "who": "phal",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मीठे अंगूर।",
+    "who": "phal",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मीठे अंगूर। आलू गोभी।",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_phal2",
+  "who": "phal",
+  "said": "सेब, कीनू, केले! पचास रुपये दर्जन केले!",
+  "calls": [
+   {
+    "heard": "सेब, कीनू, केले, 50 रुपये दर्जन केले।",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "सेब, खीनू, केले, 50 रुपये दर्जन केले।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "सेब, कीनू, केले, 50 रुपये दर्जन केले। मेरे मम्मी घर पर हैं।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kachra1",
+  "who": "kachra",
+  "said": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग अलग दीजिए।",
+  "calls": [
+   {
+    "heard": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग-अलग दीजिए।",
+    "who": "kachra",
+    "chance": 0.57,
+    "sure": true
+   },
+   {
+    "heard": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग-अलग दीजिए। चलो अंदर आओ।",
+    "who": "kachra",
+    "chance": 0.36,
+    "sure": false
+   },
+   {
+    "heard": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग-अलग दीजिए।",
+    "who": "kachra",
+    "chance": 0.57,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kachra2",
+  "who": "kachra",
+  "said": "कचरे वाला! कचरा दे दो, कचरा!",
+  "calls": [
+   {
+    "heard": "कचरे वाला कचरा दे दो, कचरा ₹100 में बैटरी।",
+    "who": "kachra",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "कचरे वाला, कचरा दे दो, कचरा। चल ना, चाय पी।",
+    "who": "kachra",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "कचरे वाला, कचरा दे दो, कचरा। ब्रेड लेते आना।",
+    "who": "kachra",
+    "chance": 0.81,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_doodh1",
+  "who": "doodh",
+  "said": "दूध ले लो दूध! गाय का शुद्ध दूध, पनीर!",
+  "calls": [
+   {
+    "heard": "दूध ले लो दूध, गाय का शुद्ध दूध, पनीर।",
+    "who": "doodh",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "दूध ले लो दूध, गाय का शुद्ध दूध, पनीर। इस बार दिवाली पर ले।",
+    "who": "doodh",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "दूध ले लो, दूध गाय का शुद्ध दूध, पनीर।",
+    "who": "doodh",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "doodh"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_doodh2",
+  "who": "doodh",
+  "said": "दही ले लो, ताज़ी छाछ, मक्खन, दही!",
+  "calls": [
+   {
+    "heard": "दही ले लो, ताज़ी खाज, मक्खन, दही।",
+    "who": "doodh",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "दही ले लो, ताज़ी छाछ, मक्खन, दही।",
+    "who": "doodh",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "दही ले लो, ताज़ी छाछ, मक्खन, दही। सब्जी वाला आप इस।",
+    "who": "doodh",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "doodh"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_machhi1",
+  "who": "machhi",
+  "said": "मच्छी ले लो मच्छी! ताज़ा माल, झींगा, मच्छी!",
+  "calls": [
+   {
+    "heard": "मच्छी ले लो, मच्छी! ताज़ा माल, झींगा, मच्छी। आंटी नमस्ते, मम्मी घर पर हैं।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "मच्छी ले लो, मच्छी! ताज़ा माल, झींगा, मच्छी।",
+    "who": "machhi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "200, मच्छी ले लो, मच्छी ताज़ा माल, छींगा, मच्छी।",
+    "who": "machhi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_machhi2",
+  "who": "machhi",
+  "said": "ज़िंदा मछली! बढ़िया मछली, ताज़ी मछली!",
+  "calls": [
+   {
+    "heard": "ज़िंदा मछली, बढ़िया मछली, ताज़ी मछली। हाँ बोल भाई।",
+    "who": "machhi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "ज़िंदा मछली, बढ़िया मछली, ताज़ी मछली। अभी रहने दो।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "जिंदा मछली, बढ़िया मछली, ताजी मछली, हे चला।",
+    "who": "machhi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_phool1",
+  "who": "phool",
+  "said": "गजरा ले लो, मोगरे का गजरा! ताज़े फूल!",
+  "calls": [
+   {
+    "heard": "गजरा ले लो मोगरे का गजरा, ताज़े फूल लेते आना।",
+    "who": "phool",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "गजरा ले लो, गोगरे का गजरा, ताज़े फूल।",
+    "who": "phool",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "गजरा ले लो मोगरे का गजरा, ताज़े फूल खाने में आलू।",
+    "who": "phool",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_phool2",
+  "who": "phool",
+  "said": "पूजा के फूल, माला, गेंदा! फूल वाला!",
+  "calls": [
+   {
+    "heard": "पूजा के फूल, माला, गेंदा फूल वाला।",
+    "who": "phool",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "पूजा के फूल, माला, गेंदा फूल वाला।",
+    "who": "phool",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "पूजा के फूल, माला, गेंदा फूल वाला। मम्मी घर पर हैं क्या?",
+    "who": "phool",
+    "chance": 0.9,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kulfi1",
+  "who": "kulfi",
+  "said": "आइसक्रीम! ठंडी आइसक्रीम, चॉकलेट, वनीला!",
+  "calls": [
+   {
+    "heard": "आइसक्रीम! ठंडी आइसक्रीम! चॉकलेट, मनीला!",
+    "who": "kulfi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "आइसक्रीम! ठंडी आइसक्रीम! चॉकलेट, वनीला!",
+    "who": "kulfi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "आइसक्रीम! ठंडी आइसक्रीम! चॉकलेट, वनीला! हाँ बोल भाई! मिनी!",
+    "who": "kulfi",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "kulfi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kulfi2",
+  "who": "kulfi",
+  "said": "मटका कुल्फ़ी! केसर पिस्ता कुल्फ़ी वाला!",
+  "calls": [
+   {
+    "heard": "मटका कुल्फी केसर पिस्ता कुल्फी वाला बैटरी बदल दी उसने।",
+    "who": "kulfi",
+    "chance": 0.84,
+    "sure": true
+   },
+   {
+    "heard": "मटका कुल्फी, केसर पिस्ता कुल्फी। चल चाय पीने चलते हैं।",
+    "who": "kulfi",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "भटका, कुल्फी, केसर पिस्ता कुल्फी वाला ब्रेड लेते आना।",
+    "who": null,
+    "chance": 0.09,
+    "sure": false
+   }
+  ],
+  "stopped": "kulfi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_chaat1",
+  "who": "chaat",
+  "said": "गरमा गरम भुट्टे! नींबू मसाला भुट्टा खाओ!",
+  "calls": [
+   {
+    "heard": "गरमा गरम भुट्टे नींबू मसाला भुट्टा खाओ।",
+    "who": "chaat",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "गरमा गरम भुट्टे, नींबू मसाला भुट्टा खाओ। दिवाली पर नई साड़ी खरीदो।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गरमा गरम भुट्टे नींबू मसाला भुट्टा खाओ।",
+    "who": "chaat",
+    "chance": 0.97,
+    "sure": true
+   }
+  ],
+  "stopped": "chaat"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_chaat2",
+  "who": "chaat",
+  "said": "चना जोर गरम! भेलपुरी, चटपटी चाट!",
+  "calls": [
+   {
+    "heard": "चला जोर गरम बेलपुरी चटपटी चाट।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चणा जोर गरम, बेलपुरी चटपटी चाट।",
+    "who": "chaat",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "चना ज़ोर गरम, भेलपुरी, चटपटी चाट दिल्ली में क्यों नहीं आता?",
+    "who": "chaat",
+    "chance": 0.71,
+    "sure": true
+   }
+  ],
+  "stopped": "chaat"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_dhaar1",
+  "who": "dhaar",
+  "said": "छुरी तेज़ करा लो! कैंची, चाकू पर धार!",
+  "calls": [
+   {
+    "heard": "छुरी तेज करा लो, हाँ जी नमस्ते, मम्मी पापा, चाकू पर धार।",
+    "who": "dhaar",
+    "chance": 0.86,
+    "sure": true
+   },
+   {
+    "heard": "छुरी तेज़ करा लो, कैदी चाकू पर धार।",
+    "who": "dhaar",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "छुरी तेज करा लो, कैंची चाकू पर धार।",
+    "who": "dhaar",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_dhaar2",
+  "who": "dhaar",
+  "said": "चाकू छुरियाँ तेज़ करवा लो!",
+  "calls": [
+   {
+    "heard": "चाकू, छुरियां, तेज करने वाले।",
+    "who": "dhaar",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चाकू, छुरियां, तेज करवाना सुबह दे देंगे।",
+    "who": "dhaar",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चाकू, छुरियां, तेज करवा लो। सामने बच्चा है।",
+    "who": "dhaar",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_repair1",
+  "who": "repair",
+  "said": "गैस चूल्हा रिपेयर! कुकर की सीटी, रबर, मिक्सी ठीक करवा लो!",
+  "calls": [
+   {
+    "heard": "गैस चूल्हा रिपेयर, कूकर की सीधी रबर मिक्सी सील करवा दूँ शाम को आते हुए।",
+    "who": "repair",
+    "chance": 0.75,
+    "sure": true
+   },
+   {
+    "heard": "गैस चूल्हा रिपेयर, कुकर की सीटी, रबर, मिक्सी ठीक करवा। गाड़ी वाले ने पिछली बार बहुत.",
+    "who": "repair",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "गैस चूल्हा रिपेयर, कुकर की सीटी, रबर, मिक्सी ठीक करवा लो।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_repair2",
+  "who": "repair",
+  "said": "छाता ठीक करा लो! पुराना छाता, कुकर बनवा लो!",
+  "calls": [
+   {
+    "heard": "छाता ठीक करा लो, पुराना छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "छाता ठीक करा लो, पुराना छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "छाता ठीक करा लो, पुराना छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_razai1",
+  "who": "razai",
+  "said": "कंबल ले लो! गरम कंबल, डबल बेड का कंबल!",
+  "calls": [
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल। अब इस गली में क्यों?",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल। कर लिया, चलो अंदर।",
+    "who": "razai",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल।",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_razai2",
+  "who": "razai",
+  "said": "गद्दे बनवा लो, रज़ाई भरवा लो, तकिया!",
+  "calls": [
+   {
+    "heard": "गद्दे बनवा लो, रजाई भरवा लो, तकिया, बैटरी बदल दी।",
+    "who": "razai",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "गद्दे बनवा लो, राई बनवा लो, तकिया।",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गद्दे बनवा लो, रजाई भरवा लो, तकिया।",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_bartan1",
+  "who": "bartan",
+  "said": "बाल्टी, टब, मग ले लो! स्टील की बाल्टी!",
+  "calls": [
+   {
+    "heard": "बाल्टी, टब, मग ले लो। स्टील की बाल्टी। अरे, ये थोड़ा सामने रखो।",
+    "who": "bartan",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "बाल्टी, टब, मग ले लो। स्टील की बाल्टी। इस बार दिवाली पर नई साड़ी।",
+    "who": "bartan",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "बाल्टी, टब, मग ले लो। तेल की बाल्टी।",
+    "who": "bartan",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "bartan"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_bartan2",
+  "who": "bartan",
+  "said": "पुराने कपड़ों के बदले बर्तन! कढ़ाई, पतीला!",
+  "calls": [
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला।",
+    "who": "bartan",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला।",
+    "who": "bartan",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला। आप इस गली में क्यों नहीं?",
+    "who": "bartan",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "bartan"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kapda1",
+  "who": "kapda",
+  "said": "चादर ले लो चादर! पर्दे, तौलिये, चादर!",
+  "calls": [
+   {
+    "heard": "चादर ले लो, चादर, पर्दे, गोलियाँ, चादर, घर पर हैं क्या?",
+    "who": "kapda",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चादर ले लो, चादर, पर्दे, तौलिए, चादर।",
+    "who": "kapda",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "चादर ले लो, चादर, पर्दे तोलिए, चादर, 200 में बैटरी बता।",
+    "who": "kapda",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kapda"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kapda2",
+  "who": "kapda",
+  "said": "सूट के कपड़े! कॉटन की साड़ियाँ, सूट!",
+  "calls": [
+   {
+    "heard": "सूट के कपड़े, कॉटन की साड़ियां, सूट। मैं नीचे नहीं खड़ा हूँ।",
+    "who": "kapda",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "सूट के कपड़े, कॉटन की साड़ियां, सूट।",
+    "who": "kapda",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "सूट के कपड़े, कॉटन की साड़ियां, सूट।",
+    "who": "kapda",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "kapda"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kn1",
+  "who": "kabadi",
+  "said": "ಹಳೇ ಕಬ್ಬಿಣ, ಹಳೇ ಪೇಪರ್, ಬಾಟಲಿ ಕೊಡಿ!",
+  "calls": [
+   {
+    "heard": "ಹಳೆ ಕಬ್ಬಿನ, ಹಳೆ ಪೇಪರ್, ಬಾಟಲಿ ಕೊಡಿ.",
+    "who": "kabadi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "ಹಳೆ ಕಪ್ಪಿನ, ಹಳೆ ಪೇಪರ್, ಬಾಟ್ಲಿ ಕೊಡಿ. ಬಾಟ್ಲಿ ವಾಲೇನೇ ಪಿಸ್ಕಿ ಬಾರ್ ಬೋಹತ್.",
+    "who": "kabadi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ಹಳೆ ಕಬ್ಬಿಣ, ಹಳೆ ಪೇಪರ್, ಬಾಟಲಿ ಕೊಡಿ.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kn2",
+  "who": "phool",
+  "said": "ಹೂವು! ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು!",
+  "calls": [
+   {
+    "heard": "ಹೂವು, ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು. ಹೂವು ವಾಲಿಕೋ ಬೋಲ್ ದೇನಾ.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ಹೂವು, ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ಹೂವು ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_kn3",
+  "who": "sabzi",
+  "said": "ಸೊಪ್ಪು! ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು!",
+  "calls": [
+   {
+    "heard": "ಸೊಪ್ಪು, ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು.",
+    "who": "sabzi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "ಸೊಪ್ಪು, ಮೆಂತೆ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು.",
+    "who": "sabzi",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "ಸೊಪ್ಪು, ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು.",
+    "who": "sabzi",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_ta1",
+  "who": "machhi",
+  "said": "மீன்! மீன்! நல்ல மீன், சங்கரா மீன்!",
+  "calls": [
+   {
+    "heard": "மீன், மீன், நல்ல மீன், சங்கரா மீன். 200 ரூபாயில் பேட்.",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "மீன், மீன், நல் மீன், சங்கரா மீன்.",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "மீன், மீன், நல்ல மீன், சங்கரா மீன்.",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_ta2",
+  "who": "sabzi",
+  "said": "காய்கறி! கீரை, தக்காளி, வெங்காயம்!",
+  "calls": [
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_ta3",
+  "who": "kabadi",
+  "said": "பழைய இரும்பு, பழைய புத்தகம், பாட்டில் எடுக்கிறோம்!",
+  "calls": [
+   {
+    "heard": "பழைய இரும்பு, பழைய புத்தகம் பாட்டில் எடுக்கிறோம்.",
+    "who": "kabadi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "பழைய இரும்பு, பழைய புத்தகம் பாட்டில் எடுக்கிறோம்.",
+    "who": "kabadi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "பழைய இரும்பு, பழைய புத்தகம் பாட்டில் எடுக்கிறோம்.",
+    "who": "kabadi",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_te1",
+  "who": "phool",
+  "said": "పూలు! మల్లెపూలు, బంతిపూలు!",
+  "calls": [
+   {
+    "heard": "పూలు, మల్లెపూలు, బంతిపూలు.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "పూలు, మల్లెపూలు, బంతిపూలు.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "పూలు, మల్లెపూలు, బంతిపూలు.",
+    "who": "phool",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_te2",
+  "who": "kabadi",
+  "said": "పాత ఇనుము కొంటాం! పాత పేపర్లు, సీసాలు!",
+  "calls": [
+   {
+    "heard": "పాత ఇనుము కొంటాం, పాత పేపర్లు, సీసాలు.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "పాత ఇనుము కొంటాం, పాత పేపర్లు, సీసాలు.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "పాత ఇనుము కొంటాం, పాత పేపర్లు, గీతాలు.",
+    "who": "kabadi",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_te3",
+  "who": "phal",
+  "said": "అరటిపండ్లు! తాజా పండ్లు, బత్తాయి!",
+  "calls": [
+   {
+    "heard": "అరటి పండ్లు, రాజా పండ్లు, బత్తాయి.",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "అడవి పండ్లు, తాజా పండ్లు, బత్తాయి.",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "అరటి పండ్లు, తాజా పండ్లు వస్తాయి. ఆలూ గోబీ బనాయి.",
+    "who": "phal",
+    "chance": 0.85,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_bn1",
+  "who": "sabzi",
+  "said": "সবজি! আলু, পটল, বেগুন, শাক নেবেন!",
+  "calls": [
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন, চাক নেবেন?",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন, শাক নেবেন।",
+    "who": "sabzi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন, শাক, নিমিশ, নিমিশ, ঘর পার হ্যায় ক্যায়?",
+    "who": "sabzi",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_bn2",
+  "who": "kabadi",
+  "said": "পুরানো কাগজ, লোহা ভাঙা, টিন ভাঙা বিক্রি!",
+  "calls": [
+   {
+    "heard": "পুরানো কাগজ, লোহা, টিন ভাঙা বিক্রি।",
+    "who": "kabadi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "পুরানো কাগজ, লোহা ভাঙা, টিন ভাঙা বিক্রি। চলো, andar aao।",
+    "who": "kabadi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "পুরানো কাগজ, লোহা, ভাঙা টিন, ভাঙা বিক্রি।",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_bn3",
+  "who": "machhi",
+  "said": "মাছ নেবে মাছ! ইলিশ মাছ, চিংড়ি!",
+  "calls": [
+   {
+    "heard": "মাছ নেবে? মাছ, ইলিশ মাছ, চিংড়ি।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "মাছ নেবে? মাছ, ইলিশ মাছ, চিংড়ি। চল না, চায়ে পিনে চল।",
+    "who": "machhi",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "মাছ নেবে? মাছ, ইলিশ মাছ, টেনজি আনা।",
+    "who": "machhi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_mr1",
+  "who": "kabadi",
+  "said": "रद्दी! भंगार, जुने पेपर, पत्रा, भंगार!",
+  "calls": [
+   {
+    "heard": "रद्दी, भंगार, जुने पेपर, पत्र, भंगार, समोर बच्चा है।",
+    "who": "kabadi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, भंगार, जुने पेपर, पत्र, भंगार.",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, भंगार, जुने पेपर, पत्रा, भंगार, ये वाली को बोल देना.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_mr2",
+  "who": "sabzi",
+  "said": "ताजी भाजी! कांदे, बटाटे, टोमॅटो!",
+  "calls": [
+   {
+    "heard": "ताजी भाजी, कांदे, बटाटे, टोमॅटो.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ताजी भाजी, कांदे, बटाटे, टोमॅटो.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "ताजी भाजी, कांदे, बटाटे, टोमॅटो, सब्जीवाला अब इस।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_mr3",
+  "who": "kachra",
+  "said": "घंटागाडी आली! ओला कचरा, सुका कचरा द्या!",
+  "calls": [
+   {
+    "heard": "घंटागाडी आली, ओला कचरा, सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.63,
+    "sure": true
+   },
+   {
+    "heard": "घंटागाडी आली, ओला कचरा, सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.63,
+    "sure": true
+   },
+   {
+    "heard": "घंटागाडी आली, ओला कचरा, सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.63,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_gu1",
+  "who": "kabadi",
+  "said": "પસ્તી! જૂના છાપાં, ભંગાર આપો!",
+  "calls": [
+   {
+    "heard": "પસ્તી, જૂના છાપા ભંગાર આપો. મેં નીચે હી ખડા હું.",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "પણ તે સવારે જોના થાપા ભંગાર હો.",
+    "who": "kabadi",
+    "chance": 0.41,
+    "sure": false
+   },
+   {
+    "heard": "બસ્તી, જુના થાપા, ભંગાળા.",
+    "who": "kachra",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_gu2",
+  "who": "sabzi",
+  "said": "શાકભાજી! બટાકા, ડુંગળી, તાજા ટામેટા!",
+  "calls": [
+   {
+    "heard": "શાકભાજી, બટાકા, ડુંગળી, તાજા ટામેટા.",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "શાકભાજી, બટાકા, ડુંગળી, તાજા ટામેટા. આ વખતે બહુ જ ઓછા પૈસા આપ્યા.",
+    "who": "sabzi",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "શાકભાજી, બટાકા, ડુંગળી, તાજા ટામેટા.",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_pa1",
+  "who": "kabadi",
+  "said": "ਕਬਾੜ ਵੇਚ ਲਓ! ਰੱਦੀ, ਪੁਰਾਣਾ ਲੋਹਾ!",
+  "calls": [
+   {
+    "heard": "ਕਵਾੜ ਵੇਚ ਲਓ ਰੱਦੀ, ਪੁਰਾਣਾ ਲੋਹਾ।",
+    "who": "kabadi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ਗਵਾਂਢ ਵੇਚ ਲਓ ਰਵਦੀਪ ਪੁਰਾਣਾ ਲੋਹਾ।",
+    "who": "kabadi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "ਕਵਾੜ ਵੇਖ ਲਓ ਰੱਦੀ, ਪਰੌਰਾ ਲੋਹਾ।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Cart loudspeaker, a little louder than the traffic",
+  "id": "f_pa2",
+  "who": "sabzi",
+  "said": "ਸਬਜ਼ੀ ਲੈ ਲਓ! ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ!",
+  "calls": [
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kabadi1",
+  "who": "kabadi",
+  "said": "कबाड़ीवाले! कबाड़ी वाले! पुराना सामान बेच दो!",
+  "calls": [
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, शाम को पुराना सामान ले दे आ।",
+    "who": "kabadi",
+    "chance": 0.84,
+    "sure": true
+   },
+   {
+    "heard": "कबाड़ी वाले ने पिछली बार बहुत पैसे दिए थे, पुराना सामान बेच दो।",
+    "who": "kabadi",
+    "chance": 0.5,
+    "sure": false
+   },
+   {
+    "heard": "कबाड़ी वाले, कबाड़ी वाले, पुराना सामान बेच दो।",
+    "who": "kabadi",
+    "chance": 0.83,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kabadi2",
+  "who": "kabadi",
+  "said": "रद्दी, कॉपी, किताब, अख़बार, लोहा, पीतल बेच लो!",
+  "calls": [
+   {
+    "heard": "रद्दी कॉफी के काम, अखबारों की जलद पे श्लोक।",
+    "who": "kabadi",
+    "chance": 0.84,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी कॉपी, किताब, अखबार, लोहा, पीतल, पेज लो।",
+    "who": "kabadi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "रद्दी, कॉफी, किताब, अखबार, लोहा, किताब। आंटी, नमस्ते। मम्मी घर पर हैं क्या?",
+    "who": "kabadi",
+    "chance": 0.66,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_sabzi1",
+  "who": "sabzi",
+  "said": "लौकी, भिंडी, करेला, तोरी, ताज़ी सब्ज़ी ले लो!",
+  "calls": [
+   {
+    "heard": "लौकी सब्जी वाला आपके गली में क्यों नहीं आता? ताजी सब्जी ले लूँ।",
+    "who": "sabzi",
+    "chance": 0.84,
+    "sure": true
+   },
+   {
+    "heard": "लौकी भिंडी करीला तोरी दासी संभी ले लो। बेटा होमवर्क कर लिया? चलो।",
+    "who": "sabzi",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "लौकी भिन्डी करेला तोरी दांते सब ले लूँ, मैं नीचे ही खड़ा हूँ।",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_sabzi2",
+  "who": "sabzi",
+  "said": "आलू बीस रुपये किलो! प्याज़ तीस रुपये किलो!",
+  "calls": [
+   {
+    "heard": "आलू 20 रुपये किलो, 200 रुपये में बैटरी बदलेंगे।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "आलू 30 रुपये। चल ना, चाय पीने चलते हैं। आलू 30 रुपये किलो।",
+    "who": "sabzi",
+    "chance": 0.7,
+    "sure": true
+   },
+   {
+    "heard": "आलू, बीन्स, रुपये। सुनो, शाम को आते हुए ब्रेड लेते आना।",
+    "who": "sabzi",
+    "chance": 0.73,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_phal1",
+  "who": "phal",
+  "said": "पपीता ले लो, अनार ले लो, मीठे अंगूर!",
+  "calls": [
+   {
+    "heard": "पपीता ले लो, अनार ले लो। अरे धीरे चला, सामने बच्चा है।",
+    "who": "phal",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मुझे तो इस बार दिवाली पर नई साड़ी चाहिए।",
+    "who": "phal",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "पपीता ले लो, अनार ले लो, मीठे अंगूर। फूल वाली को बोल देना।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_phal2",
+  "who": "phal",
+  "said": "सेब, कीनू, केले! पचास रुपये दर्जन केले!",
+  "calls": [
+   {
+    "heard": "सेब कीनो केले ₹50 दर्जन केले।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "सेब यार, मेरी बाइक चाबी कहाँ गई? केले, 50 रुपये दर्जन केले।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "सेब कीनो के लिए ₹50 दरजन के।",
+    "who": "phal",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kachra1",
+  "who": "kachra",
+  "said": "घर से कचरा निकालिए, गीला कचरा और सूखा कचरा अलग अलग दीजिए।",
+  "calls": [
+   {
+    "heard": "घर से कचरा निकालिए। आंटी नमस्ते, मम्मी घर पर हैं क्या? हाँ, कचरा अलग-अलग लीजिए।",
+    "who": "kachra",
+    "chance": 0.62,
+    "sure": true
+   },
+   {
+    "heard": "घर से कचरा निकालिए, नीला कचरा और सूखा कचरा अलग-अलग कीजिए।",
+    "who": null,
+    "chance": 0.27,
+    "sure": false
+   },
+   {
+    "heard": "घंटे घंटा निकालिए, कीला घंटा। 200 रुपये में बैटरी बदल दूँगा। अलग-अलग दीजिए।",
+    "who": "dhaar",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kachra2",
+  "who": "kachra",
+  "said": "कचरे वाला! कचरा दे दो, कचरा!",
+  "calls": [
+   {
+    "heard": "कचरे वाला, मैं नीचे कचरा ले लो कचरा।",
+    "who": null,
+    "chance": 0.25,
+    "sure": false
+   },
+   {
+    "heard": "कूड़ा कचरा दे देंगे, कचरा दे दो कचरा।",
+    "who": "kachra",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "कचरे वाला, अरे धीरे चला, सामने बच्चा है।",
+    "who": null,
+    "chance": 0.09,
+    "sure": false
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_doodh1",
+  "who": "doodh",
+  "said": "दूध ले लो दूध! गाय का शुद्ध दूध, पनीर!",
+  "calls": [
+   {
+    "heard": "सुनो, शाम को आते हुए ब्रेड लेते आना, पनीर।",
+    "who": null,
+    "chance": 0.05,
+    "sure": false
+   },
+   {
+    "heard": "दूध ले लो दूध। कबाड़ी वाले ने पिछली बार बहुत कम पैसे दिए थे। पनीर।",
+    "who": "doodh",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "दूध ले लो दूध, गाय का शुद्ध दूध। आज हम पनीर, आलू गोभी बना रहे हैं।",
+    "who": "doodh",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "doodh"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_doodh2",
+  "who": "doodh",
+  "said": "दही ले लो, ताज़ी छाछ, मक्खन, दही!",
+  "calls": [
+   {
+    "heard": "दही ले लो, ताज़ी था। फूल वाली को बोल देना कल पूजा के लिए। दही ले लो।",
+    "who": "doodh",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "दही ले लो, दाल की छाछ, मक्खन, दही।",
+    "who": "doodh",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "नहीं ले लो। आंटी नमस्ते, मम्मी घर पर हैं क्या? मक्खन नहीं।",
+    "who": "doodh",
+    "chance": 0.42,
+    "sure": false
+   }
+  ],
+  "stopped": "doodh"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_machhi1",
+  "who": "machhi",
+  "said": "मच्छी ले लो मच्छी! ताज़ा माल, झींगा, मच्छी!",
+  "calls": [
+   {
+    "heard": "मच्छी ले लो, मछली ताज़ा माल। सब्जी वाला अब इस गली में क्यों नहीं आता?",
+    "who": "machhi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "मच्छी ले लो मच्छी, ताज़ा माल। बेटा होमवर्क कर लिया? चलो अंदर आओ।",
+    "who": "machhi",
+    "chance": 0.81,
+    "sure": true
+   },
+   {
+    "heard": "मछली, मछली, तागामाय, झींगा, मछली।",
+    "who": "machhi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_machhi2",
+  "who": "machhi",
+  "said": "ज़िंदा मछली! बढ़िया मछली, ताज़ी मछली!",
+  "calls": [
+   {
+    "heard": "जिंदा मछली, बढ़िया मछली, 200 रुपये में बैटरी बदल।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "जिंदा मछली, बढ़िया मछली, चल ना दादी मरें।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "जिंदा मछली, बढ़िया मछली। शाम को आते हुए ब्रेड लेते आना।",
+    "who": "machhi",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_phool1",
+  "who": "phool",
+  "said": "गजरा ले लो, मोगरे का गजरा! ताज़े फूल!",
+  "calls": [
+   {
+    "heard": "गन्ना ले लो मोगरे का रस। अरे धीरे चला, सामने बच्चा है।",
+    "who": "phal",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "गजरा ले लो। मुझे तो इस बार दिवाली पर नई साड़ी चाहिए। कासे फूल।",
+    "who": "phool",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "गंजा ले लो मोगरे का गंजा, फूल वाली को बोल देना कल।",
+    "who": "phool",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "phal"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_phool2",
+  "who": "phool",
+  "said": "पूजा के फूल, माला, गेंदा! फूल वाला!",
+  "calls": [
+   {
+    "heard": "पूजा के फूल माला, तीन फूल वाला।",
+    "who": "phool",
+    "chance": 0.87,
+    "sure": true
+   },
+   {
+    "heard": "यार मेरी बाइक की चाबी कहाँ गई? माला गेंदा फूल वाला।",
+    "who": "phool",
+    "chance": 0.54,
+    "sure": false
+   },
+   {
+    "heard": "पूजा के फूल, माला, गेंदा, सबजी वाला अब इस गली में क्यों नहीं?",
+    "who": "phool",
+    "chance": 0.57,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kulfi1",
+  "who": "kulfi",
+  "said": "आइसक्रीम! ठंडी आइसक्रीम, चॉकलेट, वनीला!",
+  "calls": [
+   {
+    "heard": "आंटी नमस्ते, मम्मी घर पर हैं क्या?",
+    "who": null,
+    "chance": 0.05,
+    "sure": false
+   },
+   {
+    "heard": "आइसक्रीम। पानी की मोटर बंद कर दो। कटी हुई आइसक्रीम, चॉकलेट, वनीला।",
+    "who": "kulfi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "200 रुपये में बैटरी बदल दी उसने।",
+    "who": "repair",
+    "chance": 0.69,
+    "sure": true
+   }
+  ],
+  "stopped": "kulfi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kulfi2",
+  "who": "kulfi",
+  "said": "मटका कुल्फ़ी! केसर पिस्ता कुल्फ़ी वाला!",
+  "calls": [
+   {
+    "heard": "भटका कुल्फी केसर पिस्ता कुल्फी वाला। मैं नीचे ही खड़ा हूँ।",
+    "who": "kulfi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "मटका कूड़े कूड़ा कल सुबह दे देंगे।",
+    "who": "kachra",
+    "chance": 0.79,
+    "sure": true
+   },
+   {
+    "heard": "मटका अरे धीरे चला, सामने बच्चा है। केसर पिस्ता कुल्फी वाला।",
+    "who": "kulfi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kulfi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_chaat1",
+  "who": "chaat",
+  "said": "गरमा गरम भुट्टे! नींबू मसाला भुट्टा खाओ!",
+  "calls": [
+   {
+    "heard": "गरमा गरम मुट्टी सुनो, शाम को आते हुए ब्रेड लेते आना, खाओ।",
+    "who": "other",
+    "chance": 0.79,
+    "sure": true
+   },
+   {
+    "heard": "गरमा गरम कबाड़ी वाले ने पिछली बार बहुत कम पैसे दिए थे।",
+    "who": "kabadi",
+    "chance": 0.68,
+    "sure": true
+   },
+   {
+    "heard": "गरमा गरम भुट्टे आज खाने में नींबू मसाला भुट्टा खाओ।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_chaat2",
+  "who": "chaat",
+  "said": "चना जोर गरम! भेलपुरी, चटपटी चाट!",
+  "calls": [
+   {
+    "heard": "चांदोर गरम, तीड़पुरी चटपटी चाट। कल पूजा है।",
+    "who": "chaat",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "चना जोरकर, बेलपुरी, चटपटी चाट।",
+    "who": "chaat",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "चना डोर गरम, फिलपुरी चटपटी चाट। आजी नमस्ते, मम्मी घर पर हैं।",
+    "who": "chaat",
+    "chance": 0.91,
+    "sure": true
+   }
+  ],
+  "stopped": "chaat"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_dhaar1",
+  "who": "dhaar",
+  "said": "छुरी तेज़ करा लो! कैंची, चाकू पर धार!",
+  "calls": [
+   {
+    "heard": "छुरी से घरानू कैंची चालू, सब्जी वाला अब इस गली में क्यों नहीं आता?",
+    "who": "dhaar",
+    "chance": 0.61,
+    "sure": true
+   },
+   {
+    "heard": "छुरी से करा लो, कैसी चाकू पर? बेटा होमवर्क कर लिया? चलो अंदर आओ।",
+    "who": null,
+    "chance": 0.29,
+    "sure": false
+   },
+   {
+    "heard": "छुरी से करूँ कैसी जादू पर।",
+    "who": "dhaar",
+    "chance": 0.53,
+    "sure": false
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_dhaar2",
+  "who": "dhaar",
+  "said": "चाकू छुरियाँ तेज़ करवा लो!",
+  "calls": [
+   {
+    "heard": "चाकू, छुरियां, 200 रुपये में बैटरी बदल दी।",
+    "who": "dhaar",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "चाकू, छुरीयां, तेज, चल ना चाय पीने चलते हैं।",
+    "who": "dhaar",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "चाकू, छुरियां, तीर, तीर। शाम को आते हुए ब्रेड लेते आना।",
+    "who": "dhaar",
+    "chance": 0.85,
+    "sure": true
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_repair1",
+  "who": "repair",
+  "said": "गैस चूल्हा रिपेयर! कुकर की सीटी, रबर, मिक्सी ठीक करवा लो!",
+  "calls": [
+   {
+    "heard": "गैस चूल्हा रिपेयर, कुकर की सीटी, रबर, अरे धीरे चला, सामने बच्चा है।",
+    "who": "repair",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "गैस चूल्हा रिपेयर कुकर की सीटी मुझे तो इस बार दिवाली पर नई साड़ी चाहिए।",
+    "who": "repair",
+    "chance": 0.61,
+    "sure": true
+   },
+   {
+    "heard": "कैसुलर रिपेयर, गूगल की सीटी, फूल वाली को बोल देना, सीटी कर डालो।",
+    "who": "phool",
+    "chance": 0.82,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_repair2",
+  "who": "repair",
+  "said": "छाता ठीक करा लो! पुराना छाता, कुकर बनवा लो!",
+  "calls": [
+   {
+    "heard": "छाता ठीक करा लो, आज खाना उराला छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "छाता ठीक कराना, पुराना छाता या नई बाइक की चाबी कहाँ गई?",
+    "who": "repair",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "सब्जी वाला आपके गली में क्यों नहीं आता? पुराना छाता कुकर बनवा लो।",
+    "who": "repair",
+    "chance": 0.89,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_razai1",
+  "who": "razai",
+  "said": "कंबल ले लो! गरम कंबल, डबल बेड का कंबल!",
+  "calls": [
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल।",
+    "who": "razai",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "कमबल ले लो, गरम कमबल, डबल बेड का कमबल।",
+    "who": "razai",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "कंबल ले लो, गरम कंबल, डबल बेड का कंबल, बैटरी बदल दी।",
+    "who": "razai",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_razai2",
+  "who": "razai",
+  "said": "गद्दे बनवा लो, रज़ाई भरवा लो, तकिया!",
+  "calls": [
+   {
+    "heard": "गंदे बनवा लो, गंदे खा लो, तकिया।",
+    "who": "razai",
+    "chance": 0.93,
+    "sure": true
+   },
+   {
+    "heard": "गंदे बनवा लो, रसाई करवा लो, कूड़ा कल सुबह दे देंगे, अभी ले लो।",
+    "who": "kachra",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "गद्दे बनवा लो, रसायन, अरे धीरे चला, सामने बच्चा है, तकिया।",
+    "who": "razai",
+    "chance": 0.77,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_bartan1",
+  "who": "bartan",
+  "said": "बाल्टी, टब, मग ले लो! स्टील की बाल्टी!",
+  "calls": [
+   {
+    "heard": "पायल की डाउ, माउ, लेटो, स्टील की पायल की शाम को आते हुए।",
+    "who": "bartan",
+    "chance": 0.69,
+    "sure": true
+   },
+   {
+    "heard": "बाल्टी, डब, माँ, ले लो, स्टील की बाल्टी। तो बाड़ी वाले ने पिछली बार बहुत कम।",
+    "who": "bartan",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "आज खाने में आलू गोभी बना लें।",
+    "who": null,
+    "chance": 0.03,
+    "sure": false
+   }
+  ],
+  "stopped": "bartan"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_bartan2",
+  "who": "bartan",
+  "said": "पुराने कपड़ों के बदले बर्तन! कढ़ाई, पतीला!",
+  "calls": [
+   {
+    "heard": "पुराने कपड़ों के बंडल, कढ़ाई पतीला।",
+    "who": "bartan",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "पुराने कपड़ों के बदले बर्तन, कढ़ाई, पतीला।",
+    "who": "bartan",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "पुराने कपड़ों के बदले मदन, नमस्ते मम्मी, कढ़ाई पतीला।",
+    "who": "bartan",
+    "chance": 0.85,
+    "sure": true
+   }
+  ],
+  "stopped": "bartan"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kapda1",
+  "who": "kapda",
+  "said": "चादर ले लो चादर! पर्दे, तौलिये, चादर!",
+  "calls": [
+   {
+    "heard": "चादर ले लो चादर, पर्दे खोलिए। सब्जी वाला अब इस गली में क्यों नहीं आता?",
+    "who": "kapda",
+    "chance": 0.81,
+    "sure": true
+   },
+   {
+    "heard": "बेटा होमवर्क कर लिया? चलो अंदर आओ।",
+    "who": null,
+    "chance": 0.03,
+    "sure": false
+   },
+   {
+    "heard": "चादर ले लूँ चादर, पर्दे खोलिए। हाँ बोलिए, मैं नीचे ही खड़ा हूँ।",
+    "who": "kapda",
+    "chance": 0.93,
+    "sure": true
+   }
+  ],
+  "stopped": "kapda"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kapda2",
+  "who": "kapda",
+  "said": "सूट के कपड़े! कॉटन की साड़ियाँ, सूट!",
+  "calls": [
+   {
+    "heard": "शूज के कपड़े और उसकी साड़ियां। शूज। 200 रुपए में बैटरी।",
+    "who": "kapda",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "जूस के कपड़े, गोल्ड बेन की साड़ियां। चल ना चाय पीने चलते हैं।",
+    "who": "kapda",
+    "chance": 0.84,
+    "sure": true
+   },
+   {
+    "heard": "सूट के कपड़े। सुनो, शाम को आते हुए ब्रेड लेके आना। सूट।",
+    "who": "kapda",
+    "chance": 0.57,
+    "sure": true
+   }
+  ],
+  "stopped": "kapda"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kn1",
+  "who": "kabadi",
+  "said": "ಹಳೇ ಕಬ್ಬಿಣ, ಹಳೇ ಪೇಪರ್, ಬಾಟಲಿ ಕೊಡಿ!",
+  "calls": [
+   {
+    "heard": "ಹಳೆ ಗಬ್ಬಿನ ಹಳೆ ಪೇಪರ್ ಬಾಟ್ಲಿ ಕುಡಿ.",
+    "who": "kabadi",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "ಥಡೇ ಕಮ್ ಬಿನಾ, ಈ ಬಾರಿ ದಿವಾಳಿ ಪರ ನಹಿ ಸಾರಿ ಚಾಹಿಯೇ.",
+    "who": null,
+    "chance": 0.23,
+    "sure": false
+   },
+   {
+    "heard": "ಹಳೆ ಕಪ್ಪಿನ ಹಳೆ ಪೇಪರ್ ಬಾಟ್ಲಲ್ಲಿ ಕುಣಿ, ಫೂಲ್ವಾಲಿಗೆ ಫೋನ್ ದೇನಾ.",
+    "who": "kabadi",
+    "chance": 0.78,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kn2",
+  "who": "phool",
+  "said": "ಹೂವು! ಮಲ್ಲಿಗೆ ಹೂವು, ಸೇವಂತಿಗೆ ಹೂವು!",
+  "calls": [
+   {
+    "heard": "ಆಜ್ ಖಾನೆ ಮೇ ಆಲೂ್ ನಹಿ ಬನಾನೆ ಹೈ.",
+    "who": null,
+    "chance": 0.14,
+    "sure": false
+   },
+   {
+    "heard": "ಯಾರ್, ನನ್ನ ಬೈಕ್ ಕೀ ಎಲ್ಲಿ ಹೋಯ್ತು?",
+    "who": null,
+    "chance": 0.05,
+    "sure": false
+   },
+   {
+    "heard": "ಸಬ್ಜಿ ವಾಲಾ ಅಪ್ ಈ ಸ್ಟ್ರೀಟ್ ಮೇ ಕ್ಯೂಂಗೆ ನೀ ಆತಾ?",
+    "who": "sabzi",
+    "chance": 0.9,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_kn3",
+  "who": "sabzi",
+  "said": "ಸೊಪ್ಪು! ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು!",
+  "calls": [
+   {
+    "heard": "ಸೋ, ಆಂಟಿ ನಮಸ್ತೆ. ಮಮ್ಮಿ ಹರ್ ಪರ್ ಹೇ ಕ್ಯಾ?",
+    "who": "other",
+    "chance": 0.81,
+    "sure": true
+   },
+   {
+    "heard": "ಪಪ್ಪೂ, ಮೆಲ್ಲೆ ಸೊಪ್ಪು, ಪಾಲಕ್ ಸೊಪ್ಪು.",
+    "who": "sabzi",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "200 ರೂಪಾಯಿಗಳಲ್ಲಿ ಬ್ಯಾಟರಿ ಬದಲಿಸಿ.",
+    "who": "repair",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_ta1",
+  "who": "machhi",
+  "said": "மீன்! மீன்! நல்ல மீன், சங்கரா மீன்!",
+  "calls": [
+   {
+    "heard": "மீன், மீன், மல்லி, பன்னிரண்டு, பன்னிரண்டு.",
+    "who": "phool",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "கூடா, காலையில குடுங்க, இப்போ இருக்கட்டும்.",
+    "who": "doodh",
+    "chance": 0.63,
+    "sure": true
+   },
+   {
+    "heard": "மீன், மீன், மல்லி மீன். அரே, dheere சளா, சாமுன் ஏ பச்சா ஹே.",
+    "who": "machhi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "phool"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_ta2",
+  "who": "sabzi",
+  "said": "காய்கறி! கீரை, தக்காளி, வெங்காயம்!",
+  "calls": [
+   {
+    "heard": "காய் கேரி, கேளு, கேரட், தக்காளி, பிரெட், மியான்.",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "காய் கீரை தக்காளி வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "காய்கறி, கீரை, தக்காளி, வெங்காயம்.",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_ta3",
+  "who": "kabadi",
+  "said": "பழைய இரும்பு, பழைய புத்தகம், பாட்டில் எடுக்கிறோம்!",
+  "calls": [
+   {
+    "heard": "பழைய பூல்வாடி பழைய புத்தகம் பாட்டில் சிக்கிடும்.",
+    "who": "kabadi",
+    "chance": 0.91,
+    "sure": true
+   },
+   {
+    "heard": "பழைய புத்தகங்கள், பழைய புத்தகங்கள், நான் அதை பார்த்ததே இல்லை.",
+    "who": "kabadi",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "பழைய இரும்பு பழைய புத்தகம். ஆன்ட்டி நமஸ்தே. மம்மி வீட்டுல இருக்கா?",
+    "who": "kabadi",
+    "chance": 0.9,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_te1",
+  "who": "phool",
+  "said": "పూలు! మల్లెపూలు, బంతిపూలు!",
+  "calls": [
+   {
+    "heard": "సబ్జీ వాలా అబ్ ఇస్ గలీ మే క్యూం నహీ ఆతా?",
+    "who": "sabzi",
+    "chance": 0.75,
+    "sure": true
+   },
+   {
+    "heard": "పూలు మల్లెపూలు బెట్టా హోంవర్క్ చేయలేదా? చలో అండర్ అవ్.",
+    "who": "phool",
+    "chance": 0.55,
+    "sure": true
+   },
+   {
+    "heard": "పూలు మల్లె పూలు బంతి పూలు. ఆ బోల్ భాయ్. నేను నిచే.",
+    "who": "phool",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_te2",
+  "who": "kabadi",
+  "said": "పాత ఇనుము కొంటాం! పాత పేపర్లు, సీసాలు!",
+  "calls": [
+   {
+    "heard": "₹200లో బ్యాటరీ బదులు.",
+    "who": "kabadi",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "చల్నా చాయ్ పీలే చల్తే పాస్తా పే బల్లు కీ దాలు.",
+    "who": "other",
+    "chance": 0.92,
+    "sure": true
+   },
+   {
+    "heard": "పాస్తా తిను, సాయంత్రం బ్రెడ్‌ తీసుకురా. పేపర్ లో టీ తీసుకురా.",
+    "who": "other",
+    "chance": 0.46,
+    "sure": false
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_te3",
+  "who": "phal",
+  "said": "అరటిపండ్లు! తాజా పండ్లు, బత్తాయి!",
+  "calls": [
+   {
+    "heard": "అరేయ్ తిప్పడు, అరేయ్ తిప్పడు, ఆ పక్కన పచ్చ.",
+    "who": "dhaar",
+    "chance": 0.86,
+    "sure": true
+   },
+   {
+    "heard": "అరే గిరణ్, నాకు ఈసారి దివాలికి కొత్త చీర కావాలి.",
+    "who": null,
+    "chance": 0.18,
+    "sure": false
+   },
+   {
+    "heard": "అనిబ్బండు తాజా బండై.",
+    "who": "other",
+    "chance": 0.85,
+    "sure": true
+   }
+  ],
+  "stopped": "dhaar"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_bn1",
+  "who": "sabzi",
+  "said": "সবজি! আলু, পটল, বেগুন, শাক নেবেন!",
+  "calls": [
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন। আজ খেতে আলু গোবি বানাবো।",
+    "who": null,
+    "chance": 0.11,
+    "sure": false
+   },
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন, ডাঁটা। এয়ার, আমার বাইকের চাবি কোথায় গেল?",
+    "who": "sabzi",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "সবজি, আলু, পটল, বেগুন, ডাল নেবে সবজিওয়ালা।",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_bn2",
+  "who": "kabadi",
+  "said": "পুরানো কাগজ, লোহা ভাঙা, টিন ভাঙা বিক্রি!",
+  "calls": [
+   {
+    "heard": "পুরনো কাগজ, লোহা, ভাঙা টিন, ভাঙা, বিক্রি।",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "পুরানো কাগজ, লোহা, ভাঙা টিন, ভাঙা বিক্রি।",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "পুরানো কামোচনো আর বাঘের বাচ্চা বিক্রি।",
+    "who": "dhaar",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_bn3",
+  "who": "machhi",
+  "said": "মাছ নেবে মাছ! ইলিশ মাছ, চিংড়ি!",
+  "calls": [
+   {
+    "heard": "মাছ নেবে? মাছ, ইলিশ মাছ, চিংড়ি।",
+    "who": "machhi",
+    "chance": 0.96,
+    "sure": true
+   },
+   {
+    "heard": "মাছ, কুয়াতে মাছ দিয়ে দেব। এখন থাকতে দাও। মাছ, চিংড়ি।",
+    "who": "machhi",
+    "chance": 0.94,
+    "sure": true
+   },
+   {
+    "heard": "মা, ধীরে মা। আরে ধীরে চালা, সামনে বাচ্চা আছে।",
+    "who": null,
+    "chance": 0.11,
+    "sure": false
+   }
+  ],
+  "stopped": "machhi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_mr1",
+  "who": "kabadi",
+  "said": "रद्दी! भंगार, जुने पेपर, पत्रा, भंगार!",
+  "calls": [
+   {
+    "heard": "सर्दी, अंगार, चुने पेपर, पत्र, शाम को आते हुए ब्रेड लेते आना.",
+    "who": "other",
+    "chance": 0.44,
+    "sure": false
+   },
+   {
+    "heard": "कबाड़ी वालेने पिछली बार बहुत कम पैसे दिए थे.",
+    "who": null,
+    "chance": 0.08,
+    "sure": false
+   },
+   {
+    "heard": "कचरा, भंगार, जुने पेपर, खाण्यायोग्य.",
+    "who": "kabadi",
+    "chance": 0.95,
+    "sure": true
+   }
+  ],
+  "stopped": "kabadi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_mr2",
+  "who": "sabzi",
+  "said": "ताजी भाजी! कांदे, बटाटे, टोमॅटो!",
+  "calls": [
+   {
+    "heard": "ताजी भाजी, कांदे, फुलवाली को बोल देना, बटाटे, टोमॅटो.",
+    "who": "sabzi",
+    "chance": 0.64,
+    "sure": true
+   },
+   {
+    "heard": "ताजी भाजी. मॅच कोण जिंकलं? बटाटे, टोमॅटो.",
+    "who": "sabzi",
+    "chance": 0.95,
+    "sure": true
+   },
+   {
+    "heard": "ताजी भाजी, कांदे, बटाटे. आरती नमस्ते, मम्मी घर पर हैं क्या?",
+    "who": "sabzi",
+    "chance": 0.88,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_mr3",
+  "who": "kachra",
+  "said": "घंटागाडी आली! ओला कचरा, सुका कचरा द्या!",
+  "calls": [
+   {
+    "heard": "घंटागाडी आली, ओला कचरा, सुका कचरा द्या. भाजीवाला अब इन गली.",
+    "who": "kachra",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "गंडगाडीया, ओला कचरा, सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.9,
+    "sure": true
+   },
+   {
+    "heard": "घंटागाडी आली, हा बोल भाई, ओला कचरा, सुका कचरा द्या.",
+    "who": "kachra",
+    "chance": 0.71,
+    "sure": true
+   }
+  ],
+  "stopped": "kachra"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_gu1",
+  "who": "kabadi",
+  "said": "પસ્તી! જૂના છાપાં, ભંગાર આપો!",
+  "calls": [
+   {
+    "heard": "200 રૂપિયામાં પેક ફ્રી બદલવી.",
+    "who": "razai",
+    "chance": 0.88,
+    "sure": true
+   },
+   {
+    "heard": "પસ્તી, ચલ ના ચા પીને ચલતે.",
+    "who": "kabadi",
+    "chance": 0.46,
+    "sure": false
+   },
+   {
+    "heard": "પસ્તી જૂના અઠાણા, શ્રો, શામ કો આતે હુએ બ્રેડ લેતે આના.",
+    "who": "kabadi",
+    "chance": 0.92,
+    "sure": true
+   }
+  ],
+  "stopped": "razai"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_gu2",
+  "who": "sabzi",
+  "said": "શાકભાજી! બટાકા, ડુંગળી, તાજા ટામેટા!",
+  "calls": [
+   {
+    "heard": "શાકભાજી, અરે ફટાકા, ડુંગરી, તાજા ટામેટા.",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "શાકભાજી બટાકા ડુંગળી તાજા ટમેટા.",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ફૂલવાજી, શાકભાજી, બટાકા, ડુંગરી, તાજા ટમેટા.",
+    "who": "sabzi",
+    "chance": 0.96,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_pa1",
+  "who": "kabadi",
+  "said": "ਕਬਾੜ ਵੇਚ ਲਓ! ਰੱਦੀ, ਪੁਰਾਣਾ ਲੋਹਾ!",
+  "calls": [
+   {
+    "heard": "ਕਮਾਣ ਵਿੱਚ ਰੋਟੀ ਆਲੂ ਸਬਜ਼ੀ।",
+    "who": "sabzi",
+    "chance": 0.89,
+    "sure": true
+   },
+   {
+    "heard": "ਕਮਾਂਡ ਵੇਖੀ ਗਲਤੀ ਸੁਣੋ। ਯਾਰ ਮੇਰੀ ਬਾਈਕ ਦੀ ਚਾਬੀ ਕਹਾਂ ਗਈ?",
+    "who": null,
+    "chance": 0.05,
+    "sure": false
+   },
+   {
+    "heard": "ਗਮਾੜਵੀ ਧਰਤੀ ਵਾਲਾ ਆਪ ਇਸ ਗਲੀ ਵਿੱਚ ਕਿਉਂ ਨਹੀਂ ਆਉਂਦਾ?",
+    "who": "other",
+    "chance": 0.38,
+    "sure": false
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "Sung, only as loud as the traffic",
+  "id": "f_pa2",
+  "who": "sabzi",
+  "said": "ਸਬਜ਼ੀ ਲੈ ਲਓ! ਆਲੂ, ਪਿਆਜ਼, ਗੋਭੀ!",
+  "calls": [
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ ਪਿਆਜ। ਹਾਂਜੀ ਨਮਸਤੇ, ਮੰਮੀ ਘਰ ਪਰ ਹੈ ਕਿਆ?",
+    "who": "sabzi",
+    "chance": 0.85,
+    "sure": true
+   },
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ, ਪਿਆਜ਼, ਪਾਣੀ ਦੀ ਬੋਤਲ, ਟੋਪੀ, ਬਰਤਨ।",
+    "who": "sabzi",
+    "chance": 0.97,
+    "sure": true
+   },
+   {
+    "heard": "ਸਬਜ਼ੀ ਲੈ ਲਓ, ਆਲੂ ਪਿਆਜ਼। ਦੋਸਤੋ ਹੁਣ ਪਏ ਮੈਂ ਬੈਟਰੀ।",
+    "who": "sabzi",
+    "chance": 0.94,
+    "sure": true
+   }
+  ],
+  "stopped": "sabzi"
+ },
+ {
+  "way": "people talking",
+  "id": "t1",
+  "who": "nobody",
+  "said": "सुनो, शाम को आते हुए ब्रेड लेते आना।",
+  "calls": [
+   {
+    "heard": "सुनो, शाम को आते हुए ब्रेड लेते आना।",
+    "who": null,
+    "chance": 0.14,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t2",
+  "who": "nobody",
+  "said": "कबाड़ी वाले ने पिछली बार बहुत कम पैसे दिए थे।",
+  "calls": [
+   {
+    "heard": "कबाड़ी वाले ने पिछली बार बहुत कम पैसे दिए थे।",
+    "who": null,
+    "chance": 0.13,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t3",
+  "who": "nobody",
+  "said": "आज खाने में आलू गोभी बना लेती हूँ।",
+  "calls": [
+   {
+    "heard": "आज खाने में आलू गोभी बना लेती हूँ।",
+    "who": null,
+    "chance": 0.04,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t4",
+  "who": "nobody",
+  "said": "यार मेरी बाइक की चाबी कहाँ गई?",
+  "calls": [
+   {
+    "heard": "यार मेरी बाइक की चाबी कहाँ गई?",
+    "who": null,
+    "chance": 0.03,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t5",
+  "who": "nobody",
+  "said": "सब्ज़ी वाला अब इस गली में क्यों नहीं आता?",
+  "calls": [
+   {
+    "heard": "सब्जी वाला अब इस गली में क्यों नहीं आता?",
+    "who": null,
+    "chance": 0.07,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t6",
+  "who": "nobody",
+  "said": "बेटा होमवर्क कर लिया? चलो अंदर आओ।",
+  "calls": [
+   {
+    "heard": "बेटा होमवर्क कर लिया? चलो अंदर आओ।",
+    "who": null,
+    "chance": 0.03,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t7",
+  "who": "nobody",
+  "said": "हाँ बोल भाई, मैं नीचे ही खड़ा हूँ।",
+  "calls": [
+   {
+    "heard": "हाँ बोल भाई, मैं नीचे ही खड़ा हूँ।",
+    "who": "other",
+    "chance": 0.34,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t8",
+  "who": "nobody",
+  "said": "कूड़ा कल सुबह दे देंगे, अभी रहने दो।",
+  "calls": [
+   {
+    "heard": "कूड़ा कल सुबह दे देंगे, अभी रहने दो।",
+    "who": "kachra",
+    "chance": 0.42,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t9",
+  "who": "nobody",
+  "said": "अरे धीरे चला, सामने बच्चा है!",
+  "calls": [
+   {
+    "heard": "अरे धीरे चला, सामने बच्चा है।",
+    "who": null,
+    "chance": 0.07,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t10",
+  "who": "nobody",
+  "said": "मुझे तो इस बार दिवाली पर नई साड़ी चाहिए।",
+  "calls": [
+   {
+    "heard": "मुझे तो इस बार दिवाली पर नई साड़ी चाहिए।",
+    "who": null,
+    "chance": 0.13,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t11",
+  "who": "nobody",
+  "said": "फूल वाली को बोल देना कल पूजा है।",
+  "calls": [
+   {
+    "heard": "फूल वाली को बोल देना कल पूजा है।",
+    "who": null,
+    "chance": 0.19,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t12",
+  "who": "nobody",
+  "said": "मैच कौन जीता? मैंने तो देखा ही नहीं।",
+  "calls": [
+   {
+    "heard": "मैच कौन जीता? मैंने तो देखा ही नहीं।",
+    "who": null,
+    "chance": 0.09,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t13",
+  "who": "nobody",
+  "said": "आंटी नमस्ते, मम्मी घर पर हैं क्या?",
+  "calls": [
+   {
+    "heard": "आंटी नमस्ते, मम्मी घर पर हैं क्या?",
+    "who": null,
+    "chance": 0.05,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t14",
+  "who": "nobody",
+  "said": "पानी की मोटर बंद कर दो, टंकी भर गई है।",
+  "calls": [
+   {
+    "heard": "पानी की मोटर बंद कर दो, टंकी भर गई है।",
+    "who": null,
+    "chance": 0.03,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ },
+ {
+  "way": "people talking",
+  "id": "t15",
+  "who": "nobody",
+  "said": "दो सौ रुपये में बैटरी बदल दी उसने।",
+  "calls": [
+   {
+    "heard": "200 रुपये में बैटरी बदल दी उसने।",
+    "who": "repair",
+    "chance": 0.69,
+    "sure": true
+   }
+  ],
+  "stopped": "repair"
+ },
+ {
+  "way": "people talking",
+  "id": "t16",
+  "who": "nobody",
+  "said": "चल ना, चाय पीने चलते हैं।",
+  "calls": [
+   {
+    "heard": "चल ना, चाय पीने चलते हैं।",
+    "who": null,
+    "chance": 0.19,
+    "sure": false
+   }
+  ],
+  "stopped": null
+ }
+]
