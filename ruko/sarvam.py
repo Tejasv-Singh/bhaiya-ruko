@@ -102,7 +102,7 @@ async def check(said, needs):
         v = VENDORS[who]
         questions[f"asked{i}"] = {"type": "noul", "instructions": f"Is the person asking for this: {need}?"}
         questions[f"fits{i}"] = {"type": "noul", "instructions":
-                                 f"Would a {v['name']}, who {v['does']}, be the right one to help this person with what they said?"}
+                                 f"Is this something for a {v['name']}, who {v['does']}: {need}?"}
     async with client() as sarvam:
         r = await _ask(sarvam.decisions.create(
             model="sarvam-prism", state={"message_from_the_person_at_home": said}, questions=questions))
