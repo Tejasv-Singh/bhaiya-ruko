@@ -4,7 +4,9 @@
 
 ![The lane outside, the shout, and the list of what you need](docs/screens.png)
 
-<!-- After you deploy, put the live link and the demo video link here. -->
+**Try it: [bhaiya-ruko.vercel.app](https://bhaiya-ruko.vercel.app)**
+
+<!-- Put the demo video link here. -->
 
 The old newspapers have been in that corner for months. The kabadiwala walks past every week. You notice him when he is already three houses away.
 
@@ -91,7 +93,7 @@ Open http://localhost:8010. You can get a key from [Indus](https://indus.sarvam.
 
 ## Put it online
 
-Import the repo on [Vercel](https://vercel.com/new) and add `SARVAM_API_KEY` as an environment variable. Then change `/share.png` in `public/index.html` to the full address, so the picture shows when people share the link. Phones only allow the microphone on `https` pages.
+Import the repo on [Vercel](https://vercel.com/new) and add `SARVAM_API_KEY` as an environment variable. Then change the `og:image` address in `public/index.html` to your own site, so the picture shows when people share the link. Phones only allow the microphone on `https` pages.
 
 ## What it can't do yet
 
