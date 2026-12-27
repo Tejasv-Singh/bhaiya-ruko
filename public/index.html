@@ -18,48 +18,54 @@
 </head>
 <body>
 <main>
+  <header>
+    <h1><span lang="hi">भैया, रुको!</span></h1>
+    <p class="lede">Your phone waits at the window and stops the kabadiwala for you.</p>
+  </header>
+
   <section class="window" aria-label="Your window">
-    <header>
-      <h1><span lang="hi">भैया, रुको!</span></h1>
-      <p>Tell your phone what you need from the street. It waits at the window, hears the right seller coming, and shouts for him to stop.</p>
-    </header>
     <div class="view">
       <svg id="scene" viewBox="0 0 1000 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A lane outside the window"></svg>
       <div id="notice" class="notice" hidden></div>
     </div>
     <div class="heard" aria-live="polite">
-      <p id="state">Not listening yet</p>
+      <p id="state">Press the button to see it work</p>
       <p id="heard"></p>
     </div>
-    <div class="go">
-      <button id="listen" class="main">Start listening</button>
-      <button id="demo">Play me a street</button>
+    <div class="try">
+      <button id="demo" class="main big">Play me a street</button>
+      <p class="sub">A one-minute sample street. Watch it ignore people chatting, then shout when the kabadiwala calls.</p>
     </div>
-    <p id="hint" class="hint">No seller outside? Start listening and be one: <q lang="hi">कबाड़ी वाला! रद्दी, पेपर, लोहा!</q> (Kabaadi waala! Raddi, paper, loha!)</p>
   </section>
 
-  <section class="side">
-    <section aria-labelledby="need-title">
-      <h2 id="need-title">What do you need from the street?</h2>
-      <form id="need">
-        <label for="text" class="unseen">What you need</label>
-        <input id="text" maxlength="240" autocomplete="off" placeholder="Give the old newspapers to the kabadiwala">
-        <button type="button" id="say" aria-label="Say it instead">Say it</button>
-        <button type="submit" class="main small">Add</button>
-      </form>
-      <p id="need-note" class="note" role="status"></p>
-      <ul id="tasks"></ul>
-      <details id="quick">
-        <summary>Or just pick who to stop</summary>
-        <div id="chips"></div>
-      </details>
-    </section>
+  <section class="steps" aria-labelledby="use-title">
+    <h2 id="use-title">Use it at your window</h2>
+    <ol>
+      <li>
+        <h3 id="need-title">Tell it what you need</h3>
+        <form id="need" aria-labelledby="need-title">
+          <label for="text" class="unseen">What you need</label>
+          <input id="text" maxlength="240" autocomplete="off" placeholder="Give the old newspapers to the kabadiwala">
+          <button type="button" id="say" aria-label="Say it instead">Say it</button>
+          <button type="submit" class="main small">Add</button>
+        </form>
+        <p id="need-note" class="note" role="status"></p>
+        <ul id="tasks"></ul>
+        <details id="quick">
+          <summary>Or just pick who to stop</summary>
+          <div id="chips"></div>
+        </details>
+      </li>
+      <li>
+        <h3>Leave the phone at the window</h3>
+        <div class="go"><button id="listen" class="main">Start listening</button></div>
+        <p id="hint" class="hint">No seller outside? Be one and shout <q lang="hi">कबाड़ी वाला! रद्दी, पेपर, लोहा!</q> (Kabaadi waala! Raddi, paper, loha!)</p>
+      </li>
+    </ol>
+  </section>
 
-    <section aria-labelledby="when-title">
-      <h2 id="when-title">Who passes, and when</h2>
-      <div id="when"></div>
-    </section>
-
+  <details class="more">
+    <summary>Settings and timetable</summary>
     <section aria-labelledby="set-title">
       <h2 id="set-title">At your window</h2>
       <div class="set">
@@ -74,9 +80,13 @@
         <span id="ping-label">Tell my own phone</span>
         <div><button type="button" id="ping" aria-describedby="ping-note">Set up</button><p id="ping-note" class="note"></p></div>
       </div>
-      <p class="note">Sound leaves this phone only when someone calls out. It goes to Sarvam to be understood and is not saved. The list and the timetable stay on this phone.</p>
     </section>
-  </section>
+    <section aria-labelledby="when-title">
+      <h2 id="when-title">Who passes, and when</h2>
+      <div id="when"></div>
+    </section>
+    <p class="note">Sound leaves this phone only when someone calls out. It goes to Sarvam to be understood and is not saved. The list and the timetable stay on this phone.</p>
+  </details>
 </main>
 
 <div id="shout" class="shout" hidden role="alertdialog" aria-labelledby="shout-big">

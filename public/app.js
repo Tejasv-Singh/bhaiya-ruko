@@ -272,6 +272,7 @@ function begin(how) {
   $('state').classList.add('on')
   $('listen').textContent = how === 'mic' ? 'Stop listening' : 'Start listening'
   $('demo').textContent = how === 'demo' ? 'Stop the street' : 'Play me a street'
+  if (how === 'mic') document.querySelector('.window').scrollIntoView({ behavior: 'smooth', block: 'start' })   // the street and its status are at the top
 }
 function quit(why = 'Not listening') {
   stopSource?.()
