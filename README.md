@@ -41,6 +41,12 @@ A second run moved these numbers by at most one call. The misses are almost all 
 Real recordings: none yet. The calls above are computer voices, so treat them as the best case.
 <!-- real end -->
 
+## Tried by people
+
+- **A first-time user, no help (Dec 27):** my mom used the live site on a laptop with no explanation and got all the way to the shout on her own.
+- **A simpler start page (Dec 27):** the first screen had too much on it. Now it has one big **Play me a street** button and two numbered steps (tell it what you need, then start listening), with the settings folded away.
+- **Not yet:** a real street seller, and the phone at a real window with someone calling from the street.
+
 ## How it works
 
 ```
