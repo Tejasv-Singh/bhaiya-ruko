@@ -6,7 +6,7 @@
 
 **Try it: [bhaiya-ruko.vercel.app](https://bhaiya-ruko.vercel.app)**
 
-<!-- Put the demo video link here. -->
+**Demo video (2:28, with voiceover):** https://drive.google.com/file/d/1FOgk-HaGEIIkkIKYph1WT1sGsbAx4LBC/view?usp=sharing
 
 The old newspapers have been in that corner for months. The kabadiwala walks past every week. You notice him when he is already three houses away.
 
